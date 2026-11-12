@@ -198,7 +198,7 @@ kalimat, simpan sebagai versi baru, dan kembali ke versi sebelumnya kalau hasiln
 - Menegaskan ketiadaan benda dengan kata kontras (`darker`, `deeper colour`) — dirender jadi
   benda.
 - Memberi tokoh bekas luka, tahi lalat, atau tanda wajah lain sebagai "jangkar" tanpa fungsi
-  cerita. Bekas luka di alis dari contoh lama Rafa termasuk yang tidak boleh ditiru.
+  cerita.
 - Naskah generik: lihat detektor klise di `references/copywriting.md`.
 
 ## Struktur skill

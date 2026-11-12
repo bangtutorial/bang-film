@@ -28,8 +28,8 @@ patch on the right chest, up a step-ladder holding a wrench.
 
 **Nada tubuh:** tenang, pundak turun, jarang menatap mata orang lebih dari dua detik.
 
-`rafa_sheet.png` hanya acuan **tata letak** sheet tiga panel. Gambar itu dibuat sebelum aturan
-"tanpa tanda di wajah" dan masih memperlihatkan bekas luka di alis — jangan ditiru.
+`rafa_sheet.png` dibuat dari blok di atas dengan template sheet tiga panel, tanpa diedit: close-up
+kiri, depan dan belakang di kanan, nama tercetak, tanpa tanda di wajah.
 
 ---
 
