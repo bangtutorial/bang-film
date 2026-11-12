@@ -29,7 +29,9 @@ jeans, black phone pouch across the chest, <aksi di scene ini>.
 **Nada tubuh:** berdiri dengan berat di satu kaki, jempol di layar HP, tidak pernah duduk di
 anak tangga teras. Kalau gelisah, dia merapikan tali tas HP-nya.
 
-Ciri unik jangkar: tahi lalat di tulang pipi kiri.
+Tanda wajah karena cerita: tahi lalat di tulang pipi kiri — sama dengan Ibu (lihat di bawah).
+Ini pengecualian yang dibolehkan karena punya fungsi di naskah; tokoh tanpa fungsi seperti ini
+tidak diberi tanda apa pun.
 
 ---
 
@@ -57,6 +59,6 @@ back, wooden cane, <aksi di scene ini>.
 **Nada tubuh:** duduk tegak di kursi plastik dekat pintu geser, kedua tangan di atas gagang
 tongkat. Tubuhnya hampir tidak bergerak; yang bergerak matanya.
 
-Ciri unik jangkar: tahi lalat di tulang pipi kiri — **sengaja sama dengan Adit**, tempat dan
-ukurannya. Ini bukan kebetulan desain, ini tanam & bayar: penonton mengenali hubungan mereka di
-episode 3 sebelum ada dialog yang mengatakannya.
+Tanda wajah karena cerita: tahi lalat di tulang pipi kiri — **sengaja sama dengan Adit**, tempat
+dan ukurannya. Ini tanam & bayar: penonton mengenali hubungan mereka di episode 3 sebelum ada
+dialog yang mengatakannya.

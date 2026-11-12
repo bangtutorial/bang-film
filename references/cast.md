@@ -17,15 +17,14 @@ diparafrase.**
 
 ### Bentuk panjang — dipakai di prompt sheet karakter
 
-Harus memuat tujuh hal ini, dalam urutan ini:
+Harus memuat enam hal ini, dalam urutan ini:
 
 1. Kebangsaan dan jenis kelamin
 2. Usia dan tinggi
 3. Warna kulit
 4. Rambut: panjang, warna, cara ditata
 5. Bentuk wajah atau rahang
-6. **Satu ciri unik yang spesifik** — bekas luka, tahi lalat, gigi gingsul, bentuk alis
-7. Bangun badan
+6. Bangun badan
 
 Lalu wardrobe, per item, lengkap dengan warna dan bahan.
 Lalu nada tubuh: satu kalimat soal bagaimana dia berdiri dan bergerak.
@@ -33,7 +32,7 @@ Lalu nada tubuh: satu kalimat soal bagaimana dia berdiri dan bergerak.
 ```
 [RAFA] — bentuk panjang
 Indonesian man, 28 years old, 172 cm, warm brown skin, short cropped black hair,
-strong jaw, a small 1 cm scar above his left eyebrow, lean muscular build.
+strong jaw, lean muscular build.
 WARDROBE: dark navy blue long-sleeve technician uniform shirt with the sleeves rolled
 to the forearm, the name RAFA embroidered in small white letters on the right chest,
 matching dark navy work trousers, black work boots, grey cloth gloves tucked into the
@@ -41,15 +40,30 @@ trouser pocket.
 NADA TUBUH: tenang, pundak turun, jarang menatap mata orang lebih dari dua detik.
 ```
 
-**Ciri unik nomor 6 itu jangkar utamanya.** Tanpa itu, model akan menghasilkan wajah generik yang
-berubah tiap generate. Satu bekas luka kecil di tempat yang jelas jauh lebih kuat daripada lima
-kata sifat.
+### Tanpa tanda di wajah
 
-Untuk tokoh yang punya hubungan darah, ciri unik yang **sama di tempat yang sama** bisa jadi alat
-cerita — misalnya ibu dan anak sama-sama punya tahi lalat di tulang pipi kiri. Penonton mengenali
-hubungan mereka sebelum ada dialog yang menyebutkannya. Kalau dipakai, tulis eksplisit di blok
-CRITICAL prompt video bahwa ciri itu ada pada keduanya, supaya model tidak menganggapnya salah
-salin dan tidak menggabungkan dua wajah.
+**Jangan menambahkan tanda khusus di wajah atau tubuh tokoh** — bekas luka, tahi lalat, tato,
+tindik, gigi gingsul, bintik-bintik, alis yang tidak biasa. AI gambar dan AI video selalu
+melebih-lebihkan tanda kecil: luka 1 cm jadi codet, tahi lalat jadi bisul, dan tokohnya terlihat
+aneh. Tanda itu juga sering berpindah sisi antar generate.
+
+Wajah dikunci oleh **gambar sheet yang dilampirkan**, bukan oleh tanda di wajah. Deskripsinya cukup
+terdengar seperti orang biasa yang bisa ditemui di jalan.
+
+Kalau ada beberapa tokoh, bedakan mereka lewat hal yang besar dan wajar: usia, tinggi, bangun
+badan, panjang dan tatanan rambut, kacamata, dan terutama **wardrobe** — warna dan potongan baju
+paling mudah dibedakan model.
+
+**Satu-satunya pengecualian: tanda yang dibutuhkan cerita.** Misalnya ibu dan anak sama-sama punya
+tahi lalat di tulang pipi kiri, dan itu cara penonton mengenali hubungan mereka sebelum ada dialog
+yang menyebutkannya (contoh `alamat-yang-sama`). Syaratnya:
+- tandanya punya fungsi di naskah — ditanam dan dibayar, bukan hiasan;
+- tulis ukurannya kecil dan halus (`a small, faint ...`);
+- tulis eksplisit di blok CRITICAL prompt video, termasuk sisinya, dan kalau ada di dua tokoh,
+  sebutkan bahwa keduanya punya, supaya model tidak menganggapnya salah salin dan tidak
+  menggabungkan dua wajah.
+
+Tanpa fungsi cerita, jangan ditulis.
 
 Bentuk panjang ditulis dalam **bahasa Inggris** — itu bahasa prompt. Hanya baris nada tubuh yang
 boleh Indonesia, karena baris itu untuk manusia, bukan untuk model.

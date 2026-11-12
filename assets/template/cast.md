@@ -12,10 +12,12 @@ Token: `[gambar_<nama>]` · Berkas sheet: `<nama>_sheet.png`
 
 ```
 <Kebangsaan> <jenis kelamin>, <usia> years old, <tinggi> cm, <warna kulit>, <rambut:
-panjang, warna, tatanan>, <bentuk wajah/rahang>, <SATU ciri unik yang spesifik>,
-<bangun badan>.
+panjang, warna, tatanan>, <bentuk wajah/rahang>, <bangun badan>.
 WARDROBE: <per item, lengkap warna dan bahan>.
 ```
+
+Tanpa bekas luka, tahi lalat, tato, tindik, atau tanda wajah lain — kecuali dibutuhkan cerita
+(lihat `references/cast.md` bagian "Tanpa tanda di wajah").
 
 **Bentuk pendek** — dipakai di blok CHARACTERS prompt video:
 

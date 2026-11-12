@@ -5,13 +5,13 @@ license: MIT
 metadata:
   author: Bang Tutorial
   author_url: https://youtube.com/bangtutorial
-  version: "1.2.0"
-  updated: "2026-10-31"
+  version: "1.3.0"
+  updated: "2026-11-12"
 ---
 
 # Bang Film — perancang konsep & penulis prompt video AI
 
-**v1.2.0 · by [Bang Tutorial](https://youtube.com/bangtutorial) · MIT.**
+**v1.3.0 · by [Bang Tutorial](https://youtube.com/bangtutorial) · MIT.**
 
 Skill ini **asisten rancang, bukan generator**. Tidak ada gambar, video, audio, atau berkas
 media yang dibuat di sini. Yang keluar adalah berkas teks: konsep, cast bible, shot list, dan
@@ -155,6 +155,10 @@ kalimat, simpan sebagai versi baru, dan kembali ke versi sebelumnya kalau hasiln
    dipilih user.
 9. **Blok cast, set, dan properti ditulis identik, huruf per huruf.** Jangan pernah meringkas atau
    memparafrase antar berkas. Satu kata berubah, wajahnya ikut berubah.
+   **Tokoh tidak diberi tanda di wajah** — bekas luka, tahi lalat, tato, tindik. AI selalu
+   melebih-lebihkannya sampai tokoh terlihat aneh. Wajah dikunci oleh gambar sheet; tokoh dibedakan
+   lewat usia, rambut, bangun badan, dan wardrobe. Pengecualian hanya untuk tanda yang punya fungsi
+   di naskah.
 10. **`MOVEMENT NOTE` selalu ada.** Satu tokoh: berisi nada tubuhnya dari `cast.md`. Lebih dari dua
     orang di frame: **wajib** memecah gerak figuran dan melarang gerakan serempak — tanpa itu AI
     video menggerakkan mereka seperti paduan suara.
@@ -193,6 +197,8 @@ kalimat, simpan sebagai versi baru, dan kembali ke versi sebelumnya kalau hasiln
   diubah model.
 - Menegaskan ketiadaan benda dengan kata kontras (`darker`, `deeper colour`) — dirender jadi
   benda.
+- Memberi tokoh bekas luka, tahi lalat, atau tanda wajah lain sebagai "jangkar" tanpa fungsi
+  cerita. Bekas luka di alis dari contoh lama Rafa termasuk yang tidak boleh ditiru.
 - Naskah generik: lihat detektor klise di `references/copywriting.md`.
 
 ## Struktur skill

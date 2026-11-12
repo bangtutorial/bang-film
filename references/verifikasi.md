@@ -40,8 +40,11 @@ Perbaiki sampai keluarannya `Semua cek lolos.` Jangan serahkan proyek yang belum
 - [ ] Pindaian klise sudah dijalankan.
 - [ ] Genre yang bukan sudah disebut di VIDEO STYLE & FORMAT kalau premisnya bisa disalahbaca.
 - [ ] Benda berlayar di frame sudah diberi `screen always angled away from camera`.
-- [ ] Teks bebas di dalam shot tidak bertentangan dengan blok terkunci — misalnya menyebut ciri
-      unik tokoh di sisi yang salah. Pengecek hanya memeriksa blok terkunci, bukan kalimat shot.
+- [ ] Teks bebas di dalam shot tidak bertentangan dengan blok terkunci — misalnya menyebut warna
+      baju atau tatanan rambut yang berbeda. Pengecek hanya memeriksa blok terkunci, bukan kalimat
+      shot.
+- [ ] Tidak ada bekas luka, tahi lalat, tato, tindik, atau tanda wajah lain di blok tokoh,
+      kecuali tanda itu punya fungsi di naskah.
 - [ ] Shot berisiko sudah dilaporkan di gerbang 4 dan keputusan user tercatat di `naskah.md`.
 - [ ] Shot lewat celah, kaca, atau dari mata tokoh tidak menyebut tokoh atau kata tentang orang.
 - [ ] Bekas atau ketiadaan benda ditulis sebagai permukaan rata, tanpa kata kontras.
@@ -70,6 +73,7 @@ Perbaiki sampai keluarannya `Semua cek lolos.` Jangan serahkan proyek yang belum
 | Tokoh tiba-tiba di sisi lain pintu, atau di dalam ruangan yang mestinya hanya diintip | dua plate lokasi tanpa peta referensi dan tag lokasi; pintu disebut tanpa menyebut sisinya |
 | Wajah atau kepala muncul di shot lewat celah atau kaca | tokoh atau kata tentang orang disebut di shot itu — termasuk daftar larangan `no face, no head` |
 | Kamera di sisi yang salah, kaca jadi bening, pintu terbuka | sudut yang tidak ada di plate; benda yang terus ditegaskan (`stays closed`) malah diubah model |
+| Tokoh berwajah aneh: codet, bisul, tanda besar di wajah | blok tokoh memuat tanda kecil (bekas luka, tahi lalat) yang dilebih-lebihkan model — hapus kalau tidak dibutuhkan cerita |
 | Kendaraan atau benda hilang, dobel, atau pindah setelah potongan | tidak ada butir CONTINUITY yang menyebut tempat persisnya dan shot tempat ia terlihat |
 | Shot wide menyalin komposisi plate, mengabaikan teks | plate dikomposisi dari sudut lain; sebagian model memperlakukan plate sebagai pandangan kamera |
 | Bekas atau petak bersih jadi lempengan, keset, atau tambalan | ketiadaan ditegaskan dengan kata kontras (`darker`, `deeper colour`) alih-alih permukaan rata |
@@ -137,4 +141,4 @@ Urutan pakainya:
 ```
 
 Sebutkan juga kelemahan yang kamu tahu masih ada — misalnya satu scene yang shot-nya terasa
-sedikit, atau satu tokoh yang ciri uniknya kurang kuat. Lebih baik user tahu sebelum generate.
+sedikit, atau dua tokoh yang wardrobe-nya terlalu mirip. Lebih baik user tahu sebelum generate.

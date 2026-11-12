@@ -1,5 +1,22 @@
 # Changelog
 
+## 1.3.0 — 2026-11-12
+
+**Tokoh tanpa tanda di wajah.** Bentuk panjang tokoh tidak lagi wajib memuat "satu ciri unik". AI
+gambar dan video selalu melebih-lebihkan tanda kecil — luka 1 cm jadi codet, tahi lalat jadi
+bisul — dan contoh lama (Rafa dengan luka di atas alis) membuat tokoh utama di proyek baru hampir
+selalu ikut diberi luka yang sama.
+
+- `references/cast.md`: daftar wajib tinggal enam hal; bagian baru "Tanpa tanda di wajah". Wajah
+  dikunci oleh gambar sheet; tokoh dibedakan lewat usia, rambut, bangun badan, dan wardrobe.
+  Tanda wajah hanya boleh kalau punya fungsi di naskah, ditulis kecil dan disebut di CRITICAL.
+- Template `cast.md`: slot ciri unik dihapus.
+- Contoh Unit 7: luka Rafa dan tahi lalat Bu Dian dihapus dari teks; `rafa_sheet.png` ditandai
+  sebagai acuan tata letak saja.
+- Contoh `alamat-yang-sama`: tahi lalat Adit dan Ibu tetap, dicatat sebagai pengecualian karena
+  fungsi cerita.
+- `SKILL.md` aturan 9 dan daftar ditolak; `verifikasi.md` checklist dan tabel gejala.
+
 ## 1.2.0 — 2026-10-31
 
 **Pelajaran dari empat uji generate sungguhan.** Satu scene microdrama — tujuh shot, dua plate lokasi
