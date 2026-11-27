@@ -15,45 +15,56 @@ VIDEO STYLE & FORMAT
 14-second scene in the style of a modern Indonesian short drama. ONE continuous movement —
 a man edging down a narrow side passage toward a kitchen door, NOT a trailer, NOT a
 montage — covered like a real film: cut between MULTIPLE camera positions while the
-movement flows continuously. Quiet, careful pacing. Naturalistic, underplayed acting.
-Look: warm-neutral filmic colour grading, fine film grain, shallow depth of field,
-accurate Indonesian skin tones, bright midday light that never blows out. This is a quiet
-family drama, NOT horror and NOT a thriller. NOT sinetron, NO dramatic zooms, NO jump
-scares, NO rapid cutting.
+movement flows continuously. Quiet, careful pacing; every shot still opens in motion.
+Naturalistic, underplayed acting. Look: warm-neutral filmic colour grading, fine film
+grain, shallow depth of field, accurate Indonesian skin tones, bright midday light that
+never blows out. This is a quiet family drama, NOT horror and NOT a thriller. NOT
+sinetron, NO dramatic zooms, NO jump scares, NO rapid cutting.
 
 LANGUAGE
 All spoken words in INDONESIAN (Bahasa Indonesia), Jakarta register, casual spoken form —
 not formal news-reader Indonesian. Speak the lines exactly as written in the breakdown
-below: do not translate them, do not paraphrase them, do not invent extra lines. Adit is
-the only voice, and he speaks one word. No subtitles, no captions, no on-screen text of
-any kind burned into the frame. Character names are never spoken aloud unless they appear
-inside the quotation marks.
+below: do not translate them, do not paraphrase them, do not invent extra lines. Only the
+words inside double quotation marks are ever spoken aloud; every voice direction and
+every other word of this text stays silent. Adit is the only voice, and he speaks one
+word: he speaks aloud once, between 11.8s and 13.2s, and never again; he is silent before
+11.8s and from 13.2s to the end. Nobody else speaks in this clip. Numbers are spoken as
+Indonesian words. No subtitles, no captions, no on-screen text of any kind burned into
+the frame. Character names are never spoken aloud unless they appear inside the
+quotation marks.
 
 OPTICS
 Base 35mm spherical at T2.0 — natural perspective, SHALLOW depth of field, the far end of
-the passage falling soft. The over-the-shoulder shot at the door uses 50mm. Per-shot lens
-is specified in the breakdown. No wide-angle distortion, no fisheye, no zoom moves.
+the passage falling soft. The lens follows the shot size: wide and medium on 35mm, the
+medium close over his shoulder at the door on 50mm. No wide-angle distortion, no fisheye,
+no zoom moves.
 
 CAMERA
-Every cut moves to a DIFFERENT physical position — at the lane end of the passage, inside
-the passage moving backward ahead of Adit, and over his shoulder at the kitchen door.
-Never two consecutive shots from the same position. One slow backward track; everything
-else locked off. No handheld shake, no orbit, no crane. No slow-motion.
+Every shot opens in motion — Adit already mid-turn or mid-step, or the camera already
+travelling; no shot starts from a posed stand. Every cut moves to a DIFFERENT physical
+position — at the lane end of the passage, inside the passage ahead of Adit, and over his
+shoulder at the kitchen door. Never two consecutive shots from the same position.
+Movement follows the action, and all of it is slow: following behind him as he edges into
+the passage, travelling back ahead of him while he walks it, a slow push-in over his
+shoulder only where the door swings and his one word lands. Eyelines go to the lane or the
+door off the frame edge, never into the lens. No orbit, no crane. No slow-motion.
 
 LIGHTING
-A narrow strip of hard midday sun falls straight down between the two walls and lies
-along the cracked floor; everything above waist height sits in cool green-grey shade
-bounced off mossy cement. When Adit passes through the strip, the sun lights his
-shoulders for a moment and leaves them again. The kitchen doorway at the far end is a
-black slot — no light inside. Daylight 5600K; the only strong colour note is the blue of
-the water drums. Moderate contrast, shade never crushed to black.
+People and set are lit only by this place's named sources: a narrow strip of hard midday
+sun falls straight down between the two walls and lies along the cracked floor;
+everything above waist height sits in cool green-grey shade bounced off mossy cement.
+When Adit passes through the strip, the sun lights his shoulders for a moment and leaves
+them again. The kitchen doorway at the far end is a black slot — no light inside.
+Daylight 5600K; the only strong colour note is the blue of the water drums. Moderate
+contrast, shade never crushed to black.
 
 CRITICAL
 ONE character only. Nobody else appears at any point — the lane behind him and the
 passage are empty of people. Adit keeps the exact face, hairstyle and clothing from his
 reference image in every shot, including the small dark mole on his left cheekbone. No
 face swapping, no morphing, no duplicated people. Accurate Indonesian lip-sync on his one
-word.
+word — only his mouth moves while he speaks it; outside that word his mouth stays closed
+while his body keeps moving with intention.
 
 CHARACTERS (from reference images)
 ADIT [gambar_adit] — 27, faded green driver jacket with no logos, grey t-shirt, dark
@@ -76,32 +87,45 @@ onto cement. His jacket scraping the wall. The kitchen door's hinge giving one s
 creak as it swings. NO musical score at all.
 
 MOVEMENT NOTE
+In frame only: Adit. Seen from the lane end: the passage runs straight from near to far
+between the two mossy walls; the row of blue water drums near, along the wall screen
+right; the sagging clothesline with the two faded towels across the middle; the pale green
+kitchen door far, at the end, open a hand's width. Adit near at the start, then edging
+toward the door.
+Opening: Adit already turning his head back toward the empty lane, the package under his
+arm, his body already angling sideways into the passage.
+Adit is out to put the package into someone's hands himself, even if he has to find his
+own way to them, with persistence.
 Adit moves like someone who knows he should not be here: sideways, shoulders turned,
 careful steps over the drain, and only one backward glance at the lane. He does not hurry
 and he does not creep — he is still a delivery man, and he carries the package the way he
 carries every package, flat on his forearm.
+Pace: slow and careful; every shot opens in motion, a beat only where a line lands.
 
 SHOT BREAKDOWN
 
 SCENE [00:00-00:14] LORONG SAMPING — one continuous movement down the passage, cut between
 positions:
 
-SHOT 1 (0-5s), 35mm WIDE, static, from the lane end of the passage: ADIT glances back once
-at the empty lane, then turns sideways and edges into the passage, package under his arm,
-past the row of blue water drums. No dialogue.
+SHOT 1 (0.0-5.0s) · WIDE, from the lane end of the passage, eye level, following slowly
+behind him · ADIT's head already turning back once toward the empty lane, his eyes on it
+off the right edge; then he turns sideways and edges into the passage, package under his
+arm, past the row of blue water drums; the far end of the passage soft.
+SHOT 2 (5.0-10.0s) · MEDIUM, inside the passage ahead of him, eye level, travelling slowly
+back ahead of him · his shoulder already brushing the mossy wall as he edges forward; a
+faded towel on the sagging line drags across his face; he steps over the open drain
+channel; dripping water, his jacket scraping cement; the blue water drums soft behind him.
+SHOT 3 (10.0-14.0s) · MEDIUM CLOSE, cut at the chest, over his shoulder at the kitchen
+door, eye level, slow push-in · his free hand already reaching for the pale green door
+ahead, open a hand's width onto darkness; he pushes it, and it swings inward with one
+small creak; his voice begins at 11.8s and ends at 13.2s; his own shoulder soft in the
+near foreground.
 
-SHOT 2 (5-10s), 35mm MEDIUM, a slow backward track ahead of him inside the passage: his
-shoulder brushes the mossy wall, a faded towel on the sagging line drags across his face,
-he steps over the open drain channel. No dialogue — dripping water, his jacket scraping
-cement.
+LINES
+S3 (11.8-13.2s) ADIT to the dark kitchen, man, 27, quiet dry voice, Jakarta accent, almost a whisper, into the dark: "Permisi..."
+No speech in S1, S2.
 
-SHOT 3 (10-14s), 50mm MEDIUM CLOSE-UP, static, over his shoulder at the kitchen door: the
-pale green door ahead, open a hand's width onto darkness. His free hand pushes it; it
-swings inward with one small creak.
-
-ADIT (almost a whisper, into the dark): "Permisi..."
-
-The shot ends as he starts to step through — no freeze frame, no fade to black.
+The clip ends as he starts to step through — no freeze frame, no fade to black.
 ```
 
 ---
@@ -114,10 +138,11 @@ VIDEO STYLE & FORMAT
 16-second scene in the style of a modern Indonesian short drama. ONE continuous moment —
 a man standing in a stranger's living room, NOT a trailer, NOT a montage — covered like a
 real film: cut between MULTIPLE camera positions while the moment flows continuously.
-Slow pacing; he looks before he moves. Naturalistic, underplayed acting. Look:
-warm-neutral filmic colour grading, fine film grain, shallow depth of field, accurate
-Indonesian skin tones. This is a quiet family drama, NOT horror and NOT a thriller. NOT
-sinetron, NO dramatic zooms, NO jump scares, NO rapid cutting.
+Slow pacing; he looks before he moves, and every shot still opens in motion.
+Naturalistic, underplayed acting. Look: warm-neutral filmic colour grading, fine film
+grain, shallow depth of field, accurate Indonesian skin tones. This is a quiet family
+drama, NOT horror and NOT a thriller. NOT sinetron, NO dramatic zooms, NO jump scares, NO
+rapid cutting.
 
 LANGUAGE
 This scene has NO spoken dialogue — no voices, no narration, no inner monologue, no
@@ -125,30 +150,37 @@ whispering. No subtitles, no captions, no on-screen text of any kind burned into
 frame.
 
 OPTICS
-Base 35mm spherical at T2.0 — natural perspective, SHALLOW depth of field. Close-ups step
-up to 85mm (FOV approx 24 degrees). The final detail on the photograph uses a 100mm
-macro. Per-shot lens is specified in the breakdown. No wide-angle distortion, no fisheye,
-no zoom moves.
+Base 35mm spherical at T2.0 — natural perspective, SHALLOW depth of field so whatever is
+not the subject of the shot falls soft. The lens follows the shot size: wide and medium on
+35mm, close on 85mm (FOV approx 24 degrees), and the extreme close insert on the
+photograph on a 100mm macro. No wide-angle distortion, no fisheye, no zoom moves.
 
 CAMERA
-Every cut moves to a DIFFERENT physical position — the far corner of the room, beside the
-stack of boxes, behind the floral sofa, and in front of the cabinet at the height of the
-photograph. Never two consecutive shots from the same position. One very slow push;
-everything else locked off. No handheld shake, no orbit, no crane. No slow-motion.
+Every shot opens in motion — Adit already mid-step, his eyes already travelling, his hand
+already reaching, or the camera already moving; no shot starts from a posed stand. Every
+cut moves to a DIFFERENT physical position — the far corner of the room, beside the stack
+of boxes, behind the floral sofa, and in front of the cabinet at the height of the
+photograph. Never two consecutive shots from the same position. Movement follows the
+action, and all of it is slow: a slow pan with him as he comes in, travelling alongside
+him as he crosses the room, a slow push-in only where something lands on him, static only
+for the insert on the photograph. Eyelines go to the boxes, the package or the cabinet off
+the frame edge, never into the lens. No orbit, no crane. No slow-motion.
 
 LIGHTING
-One large soft source: midday daylight coming through the frosted-glass sliding door,
-milky and directionless near the door, falling off quickly toward the back of the room.
-No lamps or ceiling lights on. Faces turned toward the door glow softly; faces turned
-away go into deep warm-grey shadow. The only warm note is the brown cardboard of the
-stacked boxes catching the door light. Low-key, gentle contrast, never flat front light.
-The glass of the framed photograph catches a soft reflection of the door.
+People and set are lit only by this place's named sources. One large soft source: midday
+daylight coming through the frosted-glass sliding door, milky and directionless near the
+door, falling off quickly toward the back of the room. No lamps or ceiling lights on.
+Faces turned toward the door glow softly; faces turned away go into deep warm-grey
+shadow. The only warm note is the brown cardboard of the stacked boxes catching the door
+light. Low-key, gentle contrast, never flat front light. The glass of the framed
+photograph catches a soft reflection of the door.
 
 CRITICAL
 ONE character only. Nobody else appears at any point — the white plastic chair is EMPTY,
 and the bedroom doorway shows only its curtain. Adit keeps the exact face, hairstyle and
 clothing from his reference image in every shot, including the small dark mole on his
-left cheekbone. No face swapping, no morphing, no duplicated people.
+left cheekbone. No face swapping, no morphing, no duplicated people. His mouth stays
+closed for the whole clip while his body keeps moving with intention.
 
 CHARACTERS (from reference images)
 ADIT [gambar_adit] — 27, faded green driver jacket with no logos, grey t-shirt, dark
@@ -177,31 +209,46 @@ through the glass. A clock ticking somewhere in the house, never seen. Adit's sn
 ceramic tile. NO musical score at all.
 
 MOVEMENT NOTE
-Adit stops just inside the doorway and stays stopped longer than is comfortable. When he
-moves again it is slowly and in straight lines — to the boxes, then to the cabinet. He
-looks before he moves, and he does not touch anything until the very last moment.
+In frame only: Adit. Seen from the far corner of the room: the open kitchen doorway far,
+right of centre, the floral sofa against the same wall just left of it; the frosted
+sliding door along the left of the frame, the white plastic chair close to it, facing it
+— empty; the waist-high stack of sealed boxes middle left, against the wall beside the
+chair; the low dark wooden cabinet near right, the small framed photograph on top. Adit
+far, in the kitchen doorway at the start, then crossing toward the cabinet.
+Opening: Adit already mid-step through the open kitchen doorway, the package in his hand,
+his eyes already moving across the room.
+Adit is out to find whoever lives here and put the package into their hands, touching
+nothing that is not his, with restraint.
+Adit stops just inside the doorway and stays stopped longer than is comfortable — only
+his eyes move. When he moves again it is slowly and in straight lines — to the boxes,
+then to the cabinet. He looks before he moves, and he does not touch anything until the
+very last moment.
+Pace: slow and searching; every shot opens in motion, a beat only where a look lands.
 
 SHOT BREAKDOWN
 
 SCENE [00:00-00:16] RUANG TENGAH — one continuous moment in the living room, cut between
 positions:
 
-SHOT 1 (0-5s), 35mm WIDE, static, from the far corner of the room: ADIT steps in through
-the open kitchen doorway and stops. Milky light from the frosted sliding door; the
-waist-high stack of sealed boxes against the far wall; the white plastic chair close to
-the door, facing it — empty. No dialogue.
+SHOT 1 (0.0-5.0s) · WIDE, from the far corner of the room, eye level, slow pan with him ·
+ADIT already mid-step through the open kitchen doorway, the package in his hand; two steps
+in, he stops. Milky light from the frosted sliding door; the waist-high stack of sealed
+boxes; the white plastic chair close to the door, facing it — empty.
+SHOT 2 (5.0-9.0s) · CLOSE, cut at the collarbones, from beside the stack of boxes, eye
+level, slow push-in · Adit's eyes already travelling along the stack off the left edge,
+then down to the package in his own hand — the same brown box, the same clear tape; the
+edge of the stack soft in the near foreground.
+SHOT 3 (9.0-13.0s) · MEDIUM, from behind the floral sofa, eye level, travelling slowly
+alongside him · Adit already walking toward the low wooden cabinet, the package in his
+hand; halfway there, something on top of it stops him; the sofa's floral back soft in the
+near foreground.
+SHOT 4 (13.0-16.0s) · EXTREME CLOSE insert, in front of the cabinet at the height of the
+photograph, static · his hand already entering the frame, reaching toward the small framed
+photograph of the boy; Adit's face reflected faintly in its glass.
 
-SHOT 2 (5-9s), 85mm CLOSE-UP, static, from beside the stack of boxes: Adit's eyes travel
-along the stack, then down to the package in his own hand — the same brown box, the same
-clear tape. No dialogue.
+LINES
+No speech in any shot.
 
-SHOT 3 (9-13s), 35mm MEDIUM, very slow push, from behind the floral sofa: he walks toward
-the low wooden cabinet; halfway there, something on top of it stops him. No dialogue.
-
-SHOT 4 (13-16s), 100mm macro EXTREME CLOSE-UP, static, in front of the cabinet at the
-height of the photograph: the small framed photograph of the boy, Adit's face reflected
-faintly in its glass. His hand enters the frame, reaching toward it.
-
-The shot ends as his fingers are about to touch the frame — no freeze frame, no fade to
+The clip ends as his fingers are about to touch the frame — no freeze frame, no fade to
 black.
 ```

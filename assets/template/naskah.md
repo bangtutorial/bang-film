@@ -11,9 +11,11 @@ Dibaca sebagai cerita. Baris tanpa dialog tetap diberi nomor shot — diam adala
 
 ## Shot list
 
-| Shot | Durasi | Set | Siapa | Ukuran | Posisi kamera | Dialog |
-|---|---|---|---|---|---|---|
-| s01 | <n> s | | | | | |
+| Shot | Durasi | Set | Siapa | Ukuran | Posisi kamera | Gerak kamera | Pembuka (sudah bergerak) | Dialog |
+|---|---|---|---|---|---|---|---|---|
+| s01 | <n> s | | | | | | | |
+
+Durasi boleh satu desimal (`2.5 s`). Tiap shot dibuka dalam gerakan; durasinya tidak sama rata.
 
 Total: <n> detik — target `brief.md`: <n> detik.
 

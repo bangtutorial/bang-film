@@ -28,14 +28,14 @@ dari tumpukan, menaruhnya di lutut, mulai merobek selotipnya. Tangan ibunya bert
 
 ## Shot list
 
-| Shot | Durasi | Set | Siapa | Ukuran | Posisi kamera | Dialog |
-|---|---|---|---|---|---|---|
-| s01 | 3 s | Ruang tengah | tangan Adit, foto | ECU | di depan lemari | — |
-| s02 | 5 s | Ruang tengah | Adit, Ibu | WIDE | dari ambang pintu dapur | — |
-| s03 | 4 s | Ruang tengah | Ibu | CU | dari samping lemari | Ibu |
-| s04 | 3 s | Ruang tengah | Adit | CU | rendah, di samping tumpukan kardus | Adit |
-| s05 | 7 s | Ruang tengah | Adit, Ibu | MEDIUM | dari balik sofa | Adit, Ibu |
-| s06 | 8 s | Ruang tengah | Adit, Ibu | MEDIUM CLOSE-UP | rendah, di samping kursi plastik | — |
+| Shot | Durasi | Set | Siapa | Ukuran | Posisi kamera | Gerak kamera | Pembuka (sudah bergerak) | Dialog |
+|---|---|---|---|---|---|---|---|---|
+| s01 | 3 s | Ruang tengah | tangan Adit, foto | ECU | di depan lemari | static (insert) | ibu jari Adit sudah mengusap debu di kaca foto | — |
+| s02 | 5 s | Ruang tengah | Adit, Ibu | WIDE | dari ambang pintu dapur | slow drift | Adit sudah berbalik dari lemari; tirai kamar masih berayun di belakang Ibu | — |
+| s03 | 4 s | Ruang tengah | Ibu | CU | dari samping lemari | slow push-in | tangan Ibu sudah bergeser dari kusen ke gagang tongkat | Ibu |
+| s04 | 3 s | Ruang tengah | Adit | CU | rendah, di samping tumpukan kardus | slow push-in | napas Adit sudah tertahan | Adit |
+| s05 | 7 s | Ruang tengah | Adit, Ibu | MEDIUM | dari balik sofa | handheld lembut, ikut berjalan bersama mereka | Adit sudah melangkah menyeberangi ruangan ke arah Ibu | Adit, Ibu |
+| s06 | 8 s | Ruang tengah | Adit, Ibu | MEDIUM CLOSE-UP | rendah, di samping kursi plastik | slow push-in sangat pelan | Adit sudah menurunkan badan ke lantai | — |
 
 Total: 30 detik — target `brief.md`: 30 detik. ✓
 

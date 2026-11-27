@@ -9,7 +9,10 @@ Yang dicek:
 - sebelas blok prompt video lengkap dan berurutan, CONTINUITY (opsional) di tempatnya
 - prompt dengan lebih dari satu plate lokasi: tag lokasi di tiap SHOT, peta referensi di
   LOCATION, blok CONTINUITY ada
-- timecode SHOT bersambung tanpa celah dan berakhir tepat di durasi scene
+- timecode SHOT (boleh satu desimal) bersambung tanpa celah dan berakhir tepat di durasi scene
+- dialog hanya di LINES: tiap baris S<n> (a-bs) di dalam jendela shot-nya, tidak tumpang tindih
+- pengambilan gambar hidup: CAMERA memuat 'opens in motion'; MOVEMENT NOTE memuat
+  'In frame only:', 'Opening:', 'is out to', 'Pace:'
 - durasi tiap prompt video 4-30 detik (satu kali generate)
 - total durasi per episode sama dengan brief.md
 - token [gambar_x] cocok dengan berkas di baris "Lampirkan" dan "Simpan sebagai"
@@ -30,6 +33,8 @@ TERLARANG = ["9:16", "16:9", "4:5", "21:9", "vertical", "horizontal", "===", ".p
              "award winning", "ultra realistic", "hyper detailed"]
 DURASI_MIN, DURASI_MAKS = 4, 30
 TOKEN = r"\[(gambar_[a-z0-9_]+)\]"
+ANGKA = r"(\d+(?:\.\d+)?)"   # detik, boleh satu desimal: 2.5
+TOLERANSI = 0.05
 
 masalah = []
 jumlah = {"prompt video": 0, "prompt aset": 0, "naskah": 0}
@@ -123,22 +128,54 @@ def cek_durasi(tempat, blk, dur_judul):
         lapor(tempat, f"timecode SCENE berakhir di {m.group(1)} s, durasi {dur} s")
     if re.search(r"^SCENE \d", blk, re.M):
         lapor(tempat, "SCENE bernomor di dalam prompt — tiap prompt satu generate, tanpa nomor")
-    shots = re.findall(r"^SHOT (\d+) \((\d+)-(\d+)s\)", blk, re.M)
+    shots = re.findall(r"^SHOT (\d+) \(" + ANGKA + "-" + ANGKA + r"s\)", blk, re.M)
     if not shots:
         lapor(tempat, "tidak ada baris SHOT")
         return dur
-    harap = 0
+    harap = 0.0
+    jendela = {}
     for i, (n, a, b) in enumerate(shots, 1):
+        a, b = float(a), float(b)
         if int(n) != i:
             lapor(tempat, f"SHOT {n} seharusnya bernomor {i}")
-        if int(a) != harap:
-            lapor(tempat, f"SHOT {n} mulai di {a} s, seharusnya {harap} s")
-        if int(b) <= int(a):
+        if abs(a - harap) > TOLERANSI:
+            lapor(tempat, f"SHOT {n} mulai di {a:g} s, seharusnya {harap:g} s")
+        if b <= a:
             lapor(tempat, f"SHOT {n} berdurasi nol atau mundur")
-        harap = int(b)
-    if harap != dur:
-        lapor(tempat, f"SHOT terakhir berakhir di {harap} s, durasi scene {dur} s")
+        jendela[int(n)] = (a, b)
+        harap = b
+    if abs(harap - dur) > TOLERANSI:
+        lapor(tempat, f"SHOT terakhir berakhir di {harap:g} s, durasi scene {dur} s")
+    cek_lines(tempat, blk, jendela)
     return dur
+
+
+def cek_lines(tempat, blk, jendela):
+    """Dialog hanya di LINES: tiap baris S<n> (a-bs) berada di dalam jendela shot-nya."""
+    for nama in re.findall(r"^([A-Z][A-Z0-9 .'’-]+?)(?: \([^)]*\))?: \"", blk, re.M):
+        lapor(tempat, f"dialog {nama.strip()} diselipkan di antara shot — pindahkan ke LINES "
+                      "sebagai S<n> (mulai-selesais)")
+    lines = re.findall(r"^S(\d+) \(" + ANGKA + "-" + ANGKA + r"s\) ", blk, re.M)
+    ada_kutip = bool(re.search(r"\"[^\"]+\"", blk.split("SHOT BREAKDOWN", 1)[-1]))
+    if ada_kutip and not lines:
+        lapor(tempat, "ada dialog tapi tidak ada baris S<n> (mulai-selesais) di LINES")
+    if not re.search(r"^LINES\b", blk, re.M):
+        lapor(tempat, "SHOT BREAKDOWN tidak punya bagian LINES")
+    akhir = -1.0
+    for n, a, b in sorted(lines, key=lambda x: float(x[1])):
+        a, b = float(a), float(b)
+        if int(n) not in jendela:
+            lapor(tempat, f"baris dialog S{n} menunjuk shot yang tidak ada")
+            continue
+        s_a, s_b = jendela[int(n)]
+        if a < s_a - TOLERANSI or b > s_b + TOLERANSI:
+            lapor(tempat, f"baris dialog S{n} ({a:g}-{b:g}s) keluar dari jendela shot "
+                          f"({s_a:g}-{s_b:g}s)")
+        if b <= a:
+            lapor(tempat, f"baris dialog S{n} berdurasi nol atau mundur")
+        if a < akhir - TOLERANSI:
+            lapor(tempat, f"baris dialog S{n} tumpang tindih dengan baris sebelumnya")
+        akhir = b
 
 
 def cek_prompt_video(f, cast, sets):
@@ -195,20 +232,33 @@ def cek_prompt_video(f, cast, sets):
         lokasi = [s for s in sets.values() if s["token"] in dipakai and not s["properti"]]
         if len(lokasi) > 1:
             ganda = f"{len(lokasi)} plate lokasi dalam satu generate"
-            for n in re.findall(r"^SHOT (\d+) \(\d+-\d+s\)(?! — [^—]{1,80} —)", blk, re.M):
+            for n in re.findall(r"^SHOT (\d+) \([\d.]+-[\d.]+s\)(?! — [^—]{1,80} —)", blk, re.M):
                 lapor(tempat, f"SHOT {n} tanpa tag lokasi ({ganda})")
             if "SHOT" not in lok:
                 lapor(tempat, f"LOCATION tidak memetakan plate ke shot ({ganda})")
             if "CONTINUITY" not in isi:
                 lapor(tempat, f"blok CONTINUITY tidak ada untuk mengunci posisi tokoh ({ganda})")
 
-        if "Never two consecutive shots from the same position" not in rata(isi.get("CAMERA", "")):
+        cam = rata(isi.get("CAMERA", ""))
+        if "Never two consecutive shots from the same position" not in cam:
             lapor(tempat, "CAMERA tidak memuat 'Never two consecutive shots from the same position'")
+        if "opens in motion" not in cam:
+            lapor(tempat, "CAMERA tidak memuat 'opens in motion'")
+        gerak = rata(isi.get("MOVEMENT NOTE", ""))
+        for wajib in ("In frame only:", "Opening:", "is out to", "Pace:"):
+            if wajib not in gerak:
+                lapor(tempat, f"MOVEMENT NOTE tidak memuat '{wajib}'")
+        if "stays still and listens" in blk_rata:
+            lapor(tempat, "'stays still and listens' membekukan tokoh yang tidak bicara — kunci "
+                          "mulutnya saja")
         lang = rata(isi.get("LANGUAGE", ""))
         if "No subtitles" not in lang:
             lapor(tempat, "LANGUAGE tidak melarang subtitle")
         if "exactly as written" not in lang and "NO spoken dialogue" not in lang:
             lapor(tempat, "LANGUAGE tidak memuat 'exactly as written' atau 'NO spoken dialogue'")
+        if "exactly as written" in lang and \
+                "Only the words inside double quotation marks" not in lang:
+            lapor(tempat, "LANGUAGE tidak memuat 'Only the words inside double quotation marks'")
         if "NOT a montage" not in blk_rata:
             lapor(tempat, "VIDEO STYLE & FORMAT tidak memuat 'NOT a montage'")
         if "no freeze frame" not in blk_rata:
@@ -264,9 +314,10 @@ def cek_naskah(f, durasi_ep):
     teks = f.read_text(encoding="utf-8")
     tempat = f"{f.parent.name}/{f.name}"
     jumlah["naskah"] += 1
-    total = sum(int(d) for d in re.findall(r"^\| s\d+ \| (\d+) s \|", teks, re.M))
-    if durasi_ep and total != durasi_ep:
-        lapor(tempat, f"shot list berjumlah {total} s, brief {durasi_ep} s")
+    total = sum(float(d.replace(",", ".")) for d in
+                re.findall(r"^\| s\d+ \| (\d+(?:[.,]\d+)?) s \|", teks, re.M))
+    if durasi_ep and abs(total - durasi_ep) > TOLERANSI:
+        lapor(tempat, f"shot list berjumlah {total:g} s, brief {durasi_ep} s")
     for d in re.findall(r"^\| \d+ \| s\d+[^|]*\| (\d+) s \|", teks, re.M):
         if not DURASI_MIN <= int(d) <= DURASI_MAKS:
             lapor(tempat, f"scene {d} s di luar {DURASI_MIN}-{DURASI_MAKS} detik per generate")

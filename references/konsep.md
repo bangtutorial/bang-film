@@ -150,14 +150,23 @@ Baris tanpa dialog tetap diberi nomor shot. Diam adalah beat, bukan kekosongan.
 ### Bentuk shot list
 
 ```markdown
-| Shot | Durasi | Set | Siapa | Ukuran | Posisi kamera | Dialog |
-|---|---|---|---|---|---|---|
-| s01 | 4 s | Ruang rapat | tangan Rafa | ECU | rendah, samping tangga | — |
+| Shot | Durasi | Set | Siapa | Ukuran | Posisi kamera | Gerak kamera | Pembuka (sudah bergerak) | Dialog |
+|---|---|---|---|---|---|---|---|---|
+| s01 | 3.2 s | Ruang rapat | tangan Rafa | ECU insert | rendah, samping tangga | statis | kunci inggris sedang diturunkan | Bu Dian (off) |
+| s02 | 3.8 s | Ruang rapat | staf, Bu Dian | WIDE | ujung jauh meja | slow push-in | Bu Dian sedang berbalik ke ruangan | — |
 ```
 
 Aturan shot list:
 - **Jangan dua shot berurutan dari posisi yang sama.** Ini yang membedakan hasil yang terasa
   difilmkan dari hasil yang terasa dibuat AI.
+- **Tiap shot dibuka dalam gerakan.** Kolom *Pembuka* diisi aksi yang sudah berjalan di detik
+  pertama shot itu — melangkah, menoleh, meraih, kamera yang sudah bergerak. Kolom yang berisi
+  "berdiri" atau "diam" adalah tanda shot itu akan terasa kaku.
+- **Gerak kamera mengikuti aksi**: travelling untuk orang berjalan, handheld untuk kontak fisik,
+  slow push-in hanya saat kalimat mendarat, statis hanya untuk insert. Lihat tabelnya di
+  `references/prompt-video.md` bagian CAMERA.
+- **Durasi tidak sama rata.** Konfrontasi 1,5–4 detik per shot, insert 1–1,5 detik, shot
+  berdialog sepanjang kalimatnya plus sedikit. Durasi boleh satu desimal.
 - Selingi ukuran: setelah dua close-up, kasih satu wide supaya penonton ingat ruangannya.
 - Shot tanpa tokoh utama itu sehat — tangan, benda, ruang kosong, orang lain yang bereaksi.
 - Durasi dijumlah dan dicocokkan ke `brief.md`. Kalau lewat, lapor ke user dan tawarkan shot mana
@@ -182,7 +191,7 @@ menambah risiko, dan faktor yang menumpuk dalam satu generate saling memperburuk
 | Ketiadaan benda yang harus terbaca (bekas, petak bersih di debu) | dirender jadi benda — lempengan, keset, tambalan | permukaan rata, `not an object`, tanpa kata kontras | beat lewat benda yang ada atau reaksi tokoh |
 | Benda yang harus bertahan antar potongan (kendaraan, paket, gerbang terbuka) | hilang, dobel, atau pindah tempat | butir CONTINUITY per benda, maksimal tiga | kurangi bendanya; yang tidak penting dibiarkan keluar frame |
 | Close-up tanpa wajah (tangan, benda) di dekat momen dialog | model menyisipkan baris dialog di luar layar | jumlah baris dan letaknya di LANGUAGE — **tidak dijamin**; teks tidak bisa mengunci ini sepenuhnya | wajah pembicara terlihat di shot tempat dialognya |
-| Banyak shot dalam satu generate | semua faktor di atas berlipat; shot terakhir bisa dipendekkan | — | lebih sedikit shot, masing-masing lebih panjang |
+| Banyak shot dalam satu generate | semua faktor di atas berlipat; shot terakhir bisa dipendekkan | jendela waktu per shot dan per baris dialog yang konsisten (`prompt-video.md`) | adegan dua orang di satu ruangan kuat dengan 6–10 shot pendek; adegan yang sudah memuat faktor ruang di atas: lebih sedikit shot |
 
 Cara memakainya di gerbang 4:
 1. Setelah shot list jadi, tandai shot yang memuat faktor di atas. Tulis di bagian **Shot

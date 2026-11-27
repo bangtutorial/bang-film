@@ -5,13 +5,19 @@ license: MIT
 metadata:
   author: Bang Tutorial
   author_url: https://youtube.com/bangtutorial
-  version: "1.3.0"
-  updated: "2026-11-12"
+  version: "1.4.0"
+  updated: "2026-11-28"
 ---
 
 # Bang Film — perancang konsep & penulis prompt video AI
 
-**v1.3.0 · by [Bang Tutorial](https://youtube.com/bangtutorial) · MIT.**
+**v1.4.0 · by [Bang Tutorial](https://youtube.com/bangtutorial) · MIT.**
+
+> **Baru di 1.4.0 — pengambilan gambar yang hidup.** Tiap shot dibuka dalam gerakan, gerak kamera
+> mengikuti aksi (travelling, handheld, slow push-in, statis hanya untuk insert), baris shot
+> memakai anatomi `UKURAN, titik potong, sisi, tinggi, gerak · aksi; yang soft di mana`,
+> MOVEMENT NOTE memuat `In frame only:` / `Opening:` / tujuan tiap tokoh / `Pace:`, dan dialog
+> pindah ke bagian `LINES` dengan jendela waktu. Detailnya di `references/prompt-video.md`.
 
 Skill ini **asisten rancang, bukan generator**. Tidak ada gambar, video, audio, atau berkas
 media yang dibuat di sini. Yang keluar adalah berkas teks: konsep, cast bible, shot list, dan
@@ -111,9 +117,13 @@ baris "pakai ulang" untuk aset dari episode sebelumnya. Sheet karakter selalu ti
 Baca `references/prompt-video.md`. Ini berkas terpenting di skill ini.
 
 **Output:** `epNN/prompt-video.md` — satu judul markdown + satu blok prompt per scene. Prompt
-berisi sebelas blok, berakhir di `SHOT BREAKDOWN`. Blok opsional `CONTINUITY` ditambahkan di
-antara `LOCATION` dan `AUDIO` kalau ada benda yang harus bertahan antar potongan, atau lebih dari
-satu plate lokasi dalam satu generate.
+berisi sebelas blok, berakhir di `SHOT BREAKDOWN` (daftar shot, lalu `LINES`). Blok opsional
+`CONTINUITY` ditambahkan di antara `LOCATION` dan `AUDIO` kalau ada benda yang harus bertahan antar
+potongan, atau lebih dari satu plate lokasi dalam satu generate.
+
+Sebelum menulis baris shot, baca bagian **"Pengambilan gambar yang hidup — delapan prinsip"** di
+`references/prompt-video.md`. Itu yang membedakan gambar yang bergerak seperti film dari gambar
+yang terasa seperti foto yang digerakkan.
 
 ### 7 · VERIFIKASI & SERAH
 Baca `references/verifikasi.md`.
@@ -183,6 +193,15 @@ kalimat, simpan sebagai versi baru, dan kembali ke versi sebelumnya kalau hasiln
 18. **Memperbaiki prompt setelah generate: satu atau dua kalimat per masalah**, simpan sebagai
     versi baru, dan kembali ke versi sebelumnya kalau hasilnya memburuk. Prompt yang makin
     panjang tidak membuat model makin patuh.
+19. **Pengambilan gambar harus hidup.** Tiap shot dibuka dalam gerakan; gerak kamera mengikuti
+    aksi — travelling untuk orang berjalan, handheld untuk kontak fisik, slow push-in hanya saat
+    kalimat mendarat, statis hanya untuk insert; durasi shot tidak sama rata. MOVEMENT NOTE selalu
+    memuat `In frame only:` (peta ruang), `Opening:` (siapa yang sudah bergerak di detik nol),
+    satu kalimat `<NAMA> is out to <tujuan>, with <kualitas>.` per tokoh, dan `Pace:`.
+20. **Dialog punya jendela waktu.** Semua dialog ditulis di bagian `LINES` di akhir SHOT BREAKDOWN
+    sebagai `S<n> (mulai-selesais) PEMBICARA to LAWAN, arahan: "kalimat"`; baris shot cukup
+    mencatat `his voice begins at ...s`. LANGUAGE memuat hitungan bicara per tokoh dan kalimat
+    `Only the words inside double quotation marks are ever spoken aloud`.
 
 **Ditolak / dihindari:**
 - Memanggil model generator apa pun dari dalam skill ini.
@@ -191,6 +210,9 @@ kalimat, simpan sebagai versi baru, dan kembali ke versi sebelumnya kalau hasiln
 - Prompt video di bawah 4 detik atau di atas 30 detik. Memecah scene di tengah dialog.
 - Format prompt video satu blok per shot. Satu blok = satu scene utuh, shot ada di dalamnya.
 - Istilah `SCREENPLAY`, `ACTION`, atau `SCENE` sebagai judul bagian. Hanya `SHOT BREAKDOWN`.
+- Kamera dikunci untuk seluruh scene (`Locked-off tripod shots`, `Movement is limited to very slow
+  pushes`), shot yang dimulai dari pose (`stands`, `waits`), atau `everyone else stays still`.
+- Dialog yang diselipkan di antara baris shot tanpa jendela waktu.
 - Menyebut tokoh, napasnya, matanya, atau daftar larangan orang (`no face, no head`) di shot
   lewat celah, kaca, atau dari mata tokoh — itu yang menanam wajah di frame.
 - Menegaskan benda yang sama berulang-ulang di banyak blok. Benda yang terus disebut justru
@@ -219,5 +241,5 @@ kalimat, simpan sebagai versi baru, dan kembali ke versi sebelumnya kalau hasiln
 | `references/copywriting.md` | gerbang 2 & 4: hukum anti-generik, detektor klise, dialog yang tidak sinetron, rubrik |
 | `references/cast.md` | gerbang 3: anatomi blok cast, bentuk panjang vs pendek, token gambar, set, properti |
 | `references/prompt-aset.md` | gerbang 5: template sheet karakter 3 panel, set plate, plate properti, daftar Avoid wajib |
-| `references/prompt-video.md` | gerbang 6: sebelas blok satu per satu, CONTINUITY, peta referensi dan tag lokasi, yang dilarang masuk prompt, format SHOT BREAKDOWN |
+| `references/prompt-video.md` | gerbang 6: delapan prinsip pengambilan gambar yang hidup, sebelas blok satu per satu, CONTINUITY, peta referensi dan tag lokasi, yang dilarang masuk prompt, anatomi baris SHOT dan bagian LINES |
 | `references/verifikasi.md` | gerbang 7: pengecek, checklist manual, gejala → penyebab, memperbaiki prompt setelah user generate |

@@ -25,15 +25,15 @@ Adit terpantul samar di kacanya. Tangannya masuk ke frame.
 
 ## Shot list
 
-| Shot | Durasi | Set | Siapa | Ukuran | Posisi kamera | Dialog |
-|---|---|---|---|---|---|---|
-| s01 | 5 s | Lorong samping | Adit | WIDE | ujung lorong sisi gang | — |
-| s02 | 5 s | Lorong samping | Adit | MEDIUM | di depan Adit, bergerak mundur bersamanya | — |
-| s03 | 4 s | Lorong samping | Adit, pintu dapur | MEDIUM CLOSE-UP | dari balik bahu Adit | Adit |
-| s04 | 5 s | Ruang tengah | Adit | WIDE | sudut jauh ruang tengah | — |
-| s05 | 4 s | Ruang tengah | Adit | CU | di samping tumpukan kardus | — |
-| s06 | 4 s | Ruang tengah | Adit | MEDIUM | dari balik sofa | — |
-| s07 | 3 s | Ruang tengah | foto, pantulan Adit | ECU | di depan lemari, setinggi foto | — |
+| Shot | Durasi | Set | Siapa | Ukuran | Posisi kamera | Gerak kamera | Pembuka (sudah bergerak) | Dialog |
+|---|---|---|---|---|---|---|---|---|
+| s01 | 5 s | Lorong samping | Adit | WIDE | ujung lorong sisi gang | mengikuti pelan dari belakang | kepala Adit sudah menoleh ke gang | — |
+| s02 | 5 s | Lorong samping | Adit | MEDIUM | di depan Adit, bergerak mundur bersamanya | travelling mundur pelan di depannya | bahu Adit sudah menggesek dinding berlumut | — |
+| s03 | 4 s | Lorong samping | Adit, pintu dapur | MEDIUM CLOSE-UP | dari balik bahu Adit | slow push-in | tangan Adit sudah terulur ke pintu dapur | Adit |
+| s04 | 5 s | Ruang tengah | Adit | WIDE | sudut jauh ruang tengah | slow pan mengikutinya masuk | Adit sudah setengah melangkah lewat ambang pintu dapur | — |
+| s05 | 4 s | Ruang tengah | Adit | CU | di samping tumpukan kardus | slow push-in | mata Adit sudah menyusuri tumpukan kardus | — |
+| s06 | 4 s | Ruang tengah | Adit | MEDIUM | dari balik sofa | travelling pelan di sampingnya | Adit sudah berjalan ke arah lemari | — |
+| s07 | 3 s | Ruang tengah | foto, pantulan Adit | ECU | di depan lemari, setinggi foto | static (insert) | tangan Adit sudah masuk ke frame | — |
 
 Total: 30 detik — target `brief.md`: 30 detik. ✓
 

@@ -1,5 +1,34 @@
 # Changelog
 
+## 1.4.0 — 2026-11-28
+
+**Pengambilan gambar yang hidup.** Hasil generate terasa kaku: kamera seperti dikunci di tripod,
+tokoh berdiri dulu baru bergerak, dan yang tidak bicara membeku. Penyebabnya ada di teks — CAMERA
+membatasi semua shot ke slow push di dolly dan melarang handheld, shot dimulai dari pose, durasinya
+sama rata, dan CRITICAL menulis `everyone else stays still and listens`.
+
+- `references/prompt-video.md`: bagian baru "Pengambilan gambar yang hidup — delapan prinsip".
+  Tiap shot dibuka dalam gerakan; gerak kamera mengikuti aksi (travelling untuk orang berjalan,
+  handheld untuk kontak fisik, slow push-in hanya saat kalimat mendarat, statis hanya untuk
+  insert); eyeline ke tepi frame.
+- Anatomi baris SHOT baru: `SHOT n (a-bs) · UKURAN, titik potong, sisi, tinggi, gerak · aksi yang
+  sudah bergerak; yang soft di mana; kapan suara mulai`. Timecode boleh satu desimal; tabel
+  durasi shot per jenis.
+- MOVEMENT NOTE lima bagian: `In frame only:` (peta ruang), `Opening:` (yang sudah bergerak di
+  detik nol), satu kalimat `<NAMA> is out to <tujuan>, with <kualitas>.` per tokoh, ritme dan
+  figuran, `Pace:`.
+- Dialog pindah ke bagian `LINES` di akhir SHOT BREAKDOWN: `S<n> (a-bs) PEMBICARA to LAWAN,
+  arahan: "kalimat"`, kartu suara di baris pertama tiap pembicara. LANGUAGE memuat hitungan bicara
+  per tokoh dan `Only the words inside double quotation marks are ever spoken aloud`.
+- OPTICS: lensa mengikuti ukuran shot, tidak diulang di tiap baris. LIGHTING: pembuka
+  `lit only by this place's named sources`. CRITICAL: yang dikunci cukup mulutnya.
+- `check_prompts.py`: timecode desimal; dialog hanya di LINES dan di dalam jendela shot-nya;
+  frasa wajib `opens in motion`, `In frame only:`, `Opening:`, `is out to`, `Pace:`; menolak
+  `stays still and listens`.
+- Template `prompt-video.md` dan `naskah.md` (kolom *Gerak kamera* dan *Pembuka*); `konsep.md`
+  aturan shot list; `verifikasi.md` checklist dan tabel gejala; `SKILL.md` aturan 19–20.
+- Contoh Unit 7 dan tiga episode `alamat-yang-sama` ditulis ulang ke bentuk baru; lolos pengecek.
+
 ## 1.3.0 — 2026-11-12
 
 **Tokoh tanpa tanda di wajah.** Bentuk panjang tokoh tidak lagi wajib memuat "satu ciri unik". AI

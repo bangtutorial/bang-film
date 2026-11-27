@@ -20,10 +20,12 @@ Yang dicek mesin:
 | Sebelas blok | ada semua dan berurutan; `CONTINUITY`, kalau ada, di antara LOCATION dan AUDIO |
 | Lokasi ganda | kalau satu prompt memakai lebih dari satu plate lokasi: tiap SHOT bertag lokasi, LOCATION memetakan plate ke shot, blok `CONTINUITY` ada |
 | Durasi | tiap prompt 4–30 s; judul, baris pertama, dan baris SCENE sepakat; total episode = `brief.md`; scene di `naskah.md` 4–30 s |
-| Timecode | SHOT bernomor urut, bersambung tanpa celah, berakhir tepat di durasi scene |
+| Timecode | SHOT bernomor urut, boleh satu desimal, bersambung tanpa celah, berakhir tepat di durasi scene |
+| Dialog | hanya di `LINES`; tiap baris `S<n> (a-bs)` di dalam jendela shot-nya dan tidak tumpang tindih; tidak ada dialog yang diselipkan di antara shot |
+| Gambar hidup | CAMERA memuat `opens in motion`; MOVEMENT NOTE memuat `In frame only:`, `Opening:`, `is out to`, `Pace:`; tidak ada `stays still and listens` |
 | Token & berkas | tiap token di prompt ada berkasnya di baris "Lampirkan"; tidak ada lampiran yang tokennya tak dipakai; nama berkas sejalan dengan token |
 | Kata terlarang | rasio, `vertical`, `horizontal`, `===`, nama berkas, `SCREENPLAY`, resolusi, seed, fps, `8k`, `masterpiece`, dll; `subtitle`/`caption` di luar blok LANGUAGE |
-| Frasa wajib | `Never two consecutive shots from the same position`, `NOT a montage`, `no freeze frame`, larangan subtitle, `exactly as written` atau `NO spoken dialogue` |
+| Frasa wajib | `Never two consecutive shots from the same position`, `opens in motion`, `NOT a montage`, `no freeze frame`, larangan subtitle, `exactly as written` (dengan `Only the words inside double quotation marks`) atau `NO spoken dialogue` |
 | Sheet | label nama, `missing head`, `different faces between panels`, urutan panel |
 | Plate | `absolutely no people` |
 
@@ -32,6 +34,14 @@ Perbaiki sampai keluarannya `Semua cek lolos.` Jangan serahkan proyek yang belum
 ## Langkah 2 · Checklist yang tidak bisa dicek mesin
 
 - [ ] Tidak ada dua shot berurutan dari posisi kamera yang sama — baca kolom posisi di shot list.
+- [ ] Tiap baris SHOT dimulai dari aksi yang sedang terjadi, bukan `stands` / `waits`; shot pertama
+      cocok dengan `Opening:`.
+- [ ] Gerak kamera tiap shot cocok dengan jenis aksinya; `static` hanya di insert.
+- [ ] Durasi shot tidak sama rata.
+- [ ] Orang lain yang terlihat di shot ditulis `soft` beserta letaknya, dan letak itu cocok dengan
+      peta `In frame only:`.
+- [ ] Angka dialog sama di tiga tempat: hitungan bicara di LANGUAGE, `voice begins at` di baris
+      SHOT, dan jendela di `LINES`.
 - [ ] `MOVEMENT NOTE` sesuai jumlah orang: satu tokoh membawa nada tubuh; lebih dari dua orang
       memecah figuran dan melarang gerakan serempak.
 - [ ] Tidak ada beat penting yang bergantung pada tulisan yang harus dibaca.
@@ -65,6 +75,9 @@ Perbaiki sampai keluarannya `Semua cek lolos.` Jangan serahkan proyek yang belum
 | Drama keluarga terasa seperti film horor | VIDEO STYLE & FORMAT tidak menyebut `NOT horror` untuk premis yang bisa disalahbaca |
 | Hasil terasa seperti montase | blok VIDEO STYLE & FORMAT tidak menegaskan "ONE continuous ... NOT a montage" |
 | Potongan terasa monoton | dua shot berurutan dari posisi yang sama, atau aturan "never two consecutive shots" tidak ditulis |
+| Pengambilan gambar kaku — tokoh berdiri dulu baru bergerak, kamera seperti tripod | shot dimulai dari pose (`stands`, `waits`), tidak ada `Opening:`, CAMERA membatasi semua shot ke tripod atau slow push, durasi shot sama rata |
+| Tokoh yang tidak bicara membeku seperti patung | `everyone else stays still and listens` di CRITICAL, atau tokoh tanpa kalimat `is out to ..., with ...` |
+| Tokoh mengucapkan arahan suara ("calm low voice") atau bicara di shot yang salah | kalimat `Only the words inside double quotation marks...` tidak ada, atau jendela di `LINES` tidak cocok dengan baris SHOT |
 | Frame terasa datar | LIGHTING ditulis dengan kata sifat, bukan sumber dan arah |
 | Panel badan di sheet tanpa kepala | `missing head` tidak ada di daftar Avoid |
 | Orang bertambah antar potongan | jumlah tokoh tidak disebut eksplisit di blok CRITICAL |

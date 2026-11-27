@@ -22,15 +22,15 @@ kosong, menghadap pintu.
 
 ## Shot list
 
-| Shot | Durasi | Set | Siapa | Ukuran | Posisi kamera | Dialog |
-|---|---|---|---|---|---|---|
-| s01 | 4 s | Teras | — (lantai) | ECU | tepat di atas lantai, menghadap ke bawah | SUARA HP |
-| s02 | 5 s | Teras | Adit, motor | WIDE | seberang gang | — |
-| s03 | 4 s | Teras | tangan Adit | CU | menempel dinding di samping pintu | — |
-| s04 | 5 s | Teras | Adit | MEDIUM | rendah, dari dalam pagar | — |
-| s05 | 5 s | Teras | Adit | CU | profil, dari pagar sisi kiri | Adit |
-| s06 | 3 s | Teras | Adit | MEDIUM | dari gang, menembus jeruji pagar | — |
-| s07 | 4 s | Teras → Ruang tengah | — | POV | setinggi lantai, dari celah bawah pintu | — |
+| Shot | Durasi | Set | Siapa | Ukuran | Posisi kamera | Gerak kamera | Pembuka (sudah bergerak) | Dialog |
+|---|---|---|---|---|---|---|---|---|
+| s01 | 4 s | Teras | — (lantai) | ECU | tepat di atas lantai, menghadap ke bawah | slow push-in ke arah pintu | debu melayang di berkas matahari, daun kering sedang bergulir di lantai | SUARA HP |
+| s02 | 5 s | Teras | Adit, motor | WIDE | seberang gang | slow pan mengikuti motor, lalu Adit | motor sudah melaju pelan di gang, melambat di depan gerbang | — |
+| s03 | 4 s | Teras | tangan Adit | CU | menempel dinding di samping pintu | static (insert) | jari Adit sudah terulur ke bel | — |
+| s04 | 5 s | Teras | Adit | MEDIUM | rendah, dari dalam pagar | tilt up pelan saat Adit berdiri | Adit sudah membungkuk menaruh kardus | — |
+| s05 | 5 s | Teras | Adit | CU | profil, dari pagar sisi kiri | slow push-in sangat pelan | kepala Adit sudah terangkat dari HP ke pintu | Adit |
+| s06 | 3 s | Teras | Adit | MEDIUM | dari gang, menembus jeruji pagar | slow push-in | Adit sudah turun berjongkok | — |
+| s07 | 4 s | Teras → Ruang tengah | — | POV | setinggi lantai, dari celah bawah pintu | static (lewat celah) | debu sudah tertiup melintas di latar depan | — |
 
 Total: 30 detik — target `brief.md`: 30 detik. ✓
 

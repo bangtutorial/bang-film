@@ -8,7 +8,7 @@
 
 An agent skill that designs live-action AI video — vertical microdrama series, short films, single scenes — and writes every prompt you paste into your image and video models.
 
-[![Version](https://img.shields.io/badge/version-1.3.0-2f6fd6?style=flat-square)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-1.4.0-2f6fd6?style=flat-square)](CHANGELOG.md)
 [![License: MIT](https://img.shields.io/badge/license-MIT-3fa34d?style=flat-square)](LICENSE)
 [![Agent Skills](https://img.shields.io/badge/format-Agent%20Skills-1c2a4a?style=flat-square)](#install)
 [![Works with](https://img.shields.io/badge/works%20with-Claude%20Code%20%C2%B7%20Codex%20%C2%B7%20Gemini%20CLI%20%C2%B7%20Cursor-7a5af5?style=flat-square)](#install)
@@ -56,7 +56,7 @@ One empty reference image per location — composed from the angle of the scene'
 
 ### Video prompts
 
-One block per generation, 4–30 seconds, in eleven fixed sections: rules first, scene last. Dialogue is written in the language you chose; ratio, file names and headers never go inside.
+One block per generation, 4–30 seconds, in eleven fixed sections: rules first, scene last. Every shot opens in motion and the camera follows the action, so the clip moves like a film instead of a photo brought to life. Dialogue is written in the language you chose, in timed lines; ratio, file names and headers never go inside.
 
 <details>
 <summary><b>See an excerpt</b> — the "Unit 7" example scene</summary>
@@ -72,21 +72,42 @@ LANGUAGE
 All spoken dialogue in INDONESIAN (Bahasa Indonesia), Jakarta register, casual spoken
 form — not formal news-reader Indonesian. Speak the lines exactly as written in the
 breakdown below: do not translate them, do not paraphrase them, do not invent extra
-lines. ...
+lines. Only the words inside double quotation marks are ever spoken aloud; ...
 
-OPTICS · CAMERA · LIGHTING · CRITICAL · CHARACTERS · LOCATION · AUDIO · MOVEMENT NOTE
+CAMERA
+Every shot opens in motion — someone already mid-turn, mid-wipe or mid-step, or the camera
+already travelling; no shot starts from a posed stand. ... Never two consecutive shots
+from the same position. Movement follows the action: ...
+
+OPTICS · LIGHTING · CRITICAL · CHARACTERS · LOCATION · AUDIO
+
+MOVEMENT NOTE
+In frame only: Bu Dian, Rafa and twelve seated office staff. ...
+Opening: Rafa's hand already lowering the wrench onto the ladder tray; Bu Dian already
+turning from the ladder toward the room; one staffer sliding a pen into his pocket.
+Bu Dian is out to put the technician in his place in front of her staff, with pride.
+Rafa is out to finish the repair without giving her the fight she wants, with restraint.
+...
+Pace: slow and heavy, real silence between lines; every shot opens in motion, a beat only
+where a line lands.
 
 SHOT BREAKDOWN
 
 SCENE [00:00-00:30] RUANG RAPAT — one continuous confrontation, cut between positions:
 
-SHOT 1 (0-4s), 85mm EXTREME CLOSE-UP, static, low: a man's hand lets a wrench down onto
-the aluminium tray of a step-ladder. Off-screen, a woman's voice — cold, unhurried.
+SHOT 1 (0.0-3.2s) · EXTREME CLOSE insert, low beside the step-ladder, static · Rafa's hand
+already lowering the wrench onto the aluminium tray of the step-ladder; Bu Dian's voice
+begins off-screen at 0.4s and ends at 3.2s.
+SHOT 2 (3.2-7.0s) · WIDE, from the far end of the table, eye level, slow push-in · twelve
+staff seated along the table, one sliding a pen back into his pocket, none looking up;
+beyond them Bu Dian already turning from the ladder toward the room, folding her arms;
+Rafa soft high on the step-ladder behind her, the open panel above his head.
+...
 
-BU DIAN (off-screen): "Orang kayak kamu nggak akan pernah duduk di kursi ini."
-
-SHOT 2 (4-10s), 35mm WIDE from the far end of the table, very slow push in: twelve staff
-seated along the table, not one of them looking up. ...
+LINES
+S1 (0.4-3.2s) BU DIAN (off-screen) to RAFA, woman, 45, clear cold voice, Jakarta accent,
+unhurried: "Orang kayak kamu nggak akan pernah duduk di kursi ini."
+...
 ```
 
 Full prompt: [`assets/contoh/prompt-video.md`](assets/contoh/prompt-video.md)
@@ -145,8 +166,10 @@ flowchart LR
 - **Ordinary faces** — no scars, moles or marks invented as "anchors"; models exaggerate them. Faces are locked by the sheet; characters are told apart by age, hair, build and wardrobe.
 - **One prompt = one generation = 4–30 seconds** — longer episodes are split along the story (60 s → 30 + 30 or 20 + 20 + 20), never mid-line.
 - **Risky shots flagged before you spend credits** — the same place from both sides of a door, shots through a gap or glass, angles the plate doesn't show, props that must survive a cut. Each comes with a safer alternative; you decide.
+- **A camera that moves like a film** — every shot opens in motion, the camera follows the action (travelling for a walk, handheld for a shove, a slow push-in only where a line lands, static only for inserts), shot lengths vary, and every character gets a goal: *"Kai is out to slip away unseen, with persistence."*
+- **Timed dialogue** — lines live in their own `LINES` section with a window inside their shot, and the prompt says how many times each character speaks and that only quoted words are spoken.
 - **A repair loop** — when a clip comes back wrong, dissect it (cuts, contact sheet, transcript), change one or two sentences, save a new version, roll back if it got worse.
-- **A checker** — `assets/tools/check_prompts.py` verifies locked blocks, block order, timecodes, durations, tokens against attached files, location tags and banned words.
+- **A checker** — `assets/tools/check_prompts.py` verifies locked blocks, block order, timecodes, dialogue windows, the opens-in-motion rules, durations, tokens against attached files, location tags and banned words.
 
 ## Quick start
 
