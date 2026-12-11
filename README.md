@@ -6,9 +6,9 @@
 
 **Plan an AI film like a production — and get prompts that hold up on screen.**
 
-An agent skill that designs live-action AI video — vertical microdrama series, short films, single scenes — and writes every prompt you paste into your image and video models.
+An agent skill that designs AI video — live-action or 3D fruit cartoon — as vertical microdrama series, short films or single scenes, and writes every prompt you paste into your image and video models.
 
-[![Version](https://img.shields.io/badge/version-1.4.0-2f6fd6?style=flat-square)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-1.5.0-2f6fd6?style=flat-square)](CHANGELOG.md)
 [![License: MIT](https://img.shields.io/badge/license-MIT-3fa34d?style=flat-square)](LICENSE)
 [![Agent Skills](https://img.shields.io/badge/format-Agent%20Skills-1c2a4a?style=flat-square)](#install)
 [![Works with](https://img.shields.io/badge/works%20with-Claude%20Code%20%C2%B7%20Codex%20%C2%B7%20Gemini%20CLI%20%C2%B7%20Cursor-7a5af5?style=flat-square)](#install)
@@ -54,9 +54,26 @@ One empty reference image per location — composed from the angle of the scene'
 </p>
 <p align="center"><sub>Both sheets and the plate were generated unedited from the skill's sheet and plate prompts for the "Unit 7" example (GPT Image 2.5).</sub></p>
 
+### Fruit cartoon style
+
+Ask for a *drama buah* and the cast becomes fruit: one whole, smooth-skinned fruit per head, with eyes, nose and mouth sitting directly on the peel — no human face, no fruit costume. The story stays a straight human drama.
+
+<p align="center">
+  <img src="assets/contoh/gaya-buah/cuplikan_video.jpg" alt="Eight frames: a banana fake-crying into a headset, grinning with his watermelon boss, a panicked papaya on the phone, a green thumbs-up, the papaya smirking, the banana frozen, a surveillance room across the street, the papaya closing a curtain" width="100%">
+</p>
+<p align="center"><sub><b>Halo, Ma</b> — eight frames from a <b>single 45-second generation</b> across two locations (Happy Wan, 480p). Not retouched.</sub></p>
+
+<p align="center">
+  <img src="assets/contoh/gaya-buah/bu_pepaya_sheet.jpg" alt="Character sheet: Bu Pepaya, a papaya mother in a batik dress and cardigan" width="49%">
+  <img src="assets/contoh/gaya-buah/bos_semangka_sheet.jpg" alt="Character sheet: Bos Semangka, a watermelon boss in a black shirt" width="49%">
+</p>
+<p align="center"><sub>Every new sheet is generated with the banana sheet attached as a style anchor, so the whole cast shares one world (Seedream 5.5).</sub></p>
+
+Fruits with clustered dots, scales or spikes are avoided by default: many viewers have trypophobia.
+
 ### Video prompts
 
-One block per generation, 4–30 seconds, in eleven fixed sections: rules first, scene last. Every shot opens in motion and the camera follows the action, so the clip moves like a film instead of a photo brought to life. Dialogue is written in the language you chose, in timed lines; ratio, file names and headers never go inside.
+One block per generation, 4–45 seconds, in eleven fixed sections: rules first, scene last. Every shot opens in motion and the camera follows the action, so the clip moves like a film instead of a photo brought to life. Dialogue is written in the language you chose, in timed lines; ratio, file names and headers never go inside.
 
 <details>
 <summary><b>See an excerpt</b> — the "Unit 7" example scene</summary>
@@ -153,7 +170,7 @@ flowchart LR
 | 1 · Brief | two question cards — nothing is assumed | `brief.md` |
 | 2 · Concept | logline, three-line premise, arc, three hooks on different formulas | `konsep.md` |
 | 3 · Bible | locked long and short form per character, location and recurring prop | `cast.md`, `set.md` |
-| 4 · Script | dialogue as a readable story, shot list, split into 4–30 s generations, risky shots flagged | `epNN/naskah.md` |
+| 4 · Script | dialogue as a readable story, shot list, split into 4–45 s generations, risky shots flagged | `epNN/naskah.md` |
 | 5 · Assets | three-panel sheets, set and prop plates | `epNN/prompt-aset.md` |
 | 6 · Video | eleven-block prompts, one per generation | `epNN/prompt-video.md` |
 | 7 · Verify | `check_prompts.py` must pass, then a manual checklist | handover |
@@ -164,7 +181,8 @@ flowchart LR
 - **Nothing assumed** — aspect ratio, duration and episode count are always asked. Shot count is never asked: the script and the video model decide.
 - **A locked bible** — every character, location and recurring prop has one text block, copied identically everywhere, and an image token like `[gambar_rafa]` that matches its file name.
 - **Ordinary faces** — no scars, moles or marks invented as "anchors"; models exaggerate them. Faces are locked by the sheet; characters are told apart by age, hair, build and wardrobe.
-- **One prompt = one generation = 4–30 seconds** — longer episodes are split along the story (60 s → 30 + 30 or 20 + 20 + 20), never mid-line.
+- **One prompt = one generation = 4–45 seconds** — longer episodes are split along the story (60 s → 30 + 30 or 20 + 20 + 20), never mid-line. Many video models still stop at 30 seconds, so the agent tells you when a scene needs a longer one.
+- **Two looks** — live-action, or a 3D fruit cartoon when you ask for one, with its own locked design rules, templates and checks.
 - **Risky shots flagged before you spend credits** — the same place from both sides of a door, shots through a gap or glass, angles the plate doesn't show, props that must survive a cut. Each comes with a safer alternative; you decide.
 - **A camera that moves like a film** — every shot opens in motion, the camera follows the action (travelling for a walk, handheld for a shove, a slow push-in only where a line lands, static only for inserts), shot lengths vary, and every character gets a goal: *"Kai is out to slip away unseen, with persistence."*
 - **Timed dialogue** — lines live in their own `LINES` section with a window inside their shot, and the prompt says how many times each character speaks and that only quoted words are spoken.
@@ -223,7 +241,7 @@ git clone https://github.com/bangtutorial/bang-film
 | Gemini CLI · Cursor · others | copy into the project and reference `SKILL.md` from `GEMINI.md`, `.cursor/rules`, or the system prompt |
 | Plain chat (no agent) | paste `SKILL.md` + `references/prompt-video.md` as instructions |
 
-The skill triggers on requests like "bikin microdrama…", "short movie AI…", "prompt video AI…", "sheet karakter…", or continuing an existing series.
+The skill triggers on requests like "bikin microdrama…", "short movie AI…", "prompt video AI…", "sheet karakter…", "drama buah…", or continuing an existing series.
 
 ## Requirements
 
@@ -246,10 +264,12 @@ references/
   cast.md                    gate 3: locked character, set and prop blocks
   prompt-aset.md             gate 5: three-panel sheets, set and prop plates
   prompt-video.md            gate 6: the eleven blocks, CONTINUITY, reference map, location tags
+  gaya-buah.md               fruit cartoon look only: design rules, templates, story rules
   verifikasi.md              gate 7: checker, checklist, symptom → cause, repair loop
 assets/
   template/                  empty skeletons copied into a new project
-  contoh/                    "Unit 7" excerpts + sheet; alamat-yang-sama/ is a full project
+  contoh/                    "Unit 7" excerpts + sheet; alamat-yang-sama/ is a full project;
+                             gaya-buah/ holds the fruit style anchor, sheets and prompts
   tools/check_prompts.py     gate 7 checker (Python 3, no dependencies)
 docs/                        images for this README
 ```

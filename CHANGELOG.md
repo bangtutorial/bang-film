@@ -1,5 +1,28 @@
 # Changelog
 
+## 1.5.0 — 2026-12-11
+
+**Gaya kartun buah 3D.** Kalau user minta "drama buah", "karakter buah", atau "style buah", tokohnya
+jadi buah utuh berkulit mulus dengan mata, hidung, dan mulut langsung di kulitnya. Lahir dari satu
+proyek sungguhan, "Halo, Ma": tiga rancangan tokoh gagal dulu — manusia bersisik, lalu anak kecil
+bertudung buah — sebelum bentuknya ketemu.
+
+- `references/gaya-buah.md`: tujuh aturan rupa, kalimat prompt yang merusak bentuknya, pilihan buah
+  (dan yang dihindari karena tripofobia), bentuk blok cast, template sheet dan plate, blok prompt
+  video yang berubah, aturan cerita, checklist, dan tabel gejala.
+- Jangkar gaya: sheet tokoh baru dibuat dengan melampirkan `pisang_sheet.png`, supaya semua tokoh
+  terlihat satu dunia.
+- `assets/contoh/gaya-buah/`: lima sheet, satu plate, cuplikan video, dan prompt aslinya.
+- `check_prompts.py`: kalau Look di `brief.md` memuat kata "buah", sheet wajib menaruh fitur di kulit
+  buah, buahnya utuh, badannya dewasa, tanpa kata foto realistis; CRITICAL wajib melarang wajah
+  manusia. Panel kiri boleh ditulis `close-up` tanpa `tight`.
+- `SKILL.md` aturan 21; `brief.md`, `cast.md`, `prompt-aset.md`, dan `prompt-video.md` menunjuk ke
+  panduan ini. Alur live-action tidak berubah.
+
+**Satu prompt video sekarang 4–45 detik**, naik dari 30. Banyak AI video masih berhenti di 30 detik,
+jadi skill menyebutkan ke user kalau sebuah scene butuh durasi lebih panjang. Pengecek, template, dan
+tabel pembagian scene ikut disesuaikan.
+
 ## 1.4.0 — 2026-11-28
 
 **Pengambilan gambar yang hidup.** Hasil generate terasa kaku: kamera seperti dikunci di tripod,

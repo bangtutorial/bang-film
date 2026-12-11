@@ -209,12 +209,14 @@ lewat pintu, kendaraan yang datang dan pergi, atau barang yang ditinggal memuat 
 
 Satu blok prompt video = **satu scene** = **satu kali generate**.
 
-**Batas keras: 4–30 detik per scene.** AI video sekarang menerima minimal 4 detik dan maksimal
-30 detik sekali generate. Di luar rentang itu, prompt tidak bisa dipakai.
+**Batas keras: 4–45 detik per scene.** Di luar rentang itu, prompt tidak bisa dipakai. Angka 45
+adalah batas AI video yang paling panjang; **banyak yang berhenti di 30 detik**. Jadi untuk scene di
+atas 30 detik, sebutkan ke user bahwa AI video-nya harus menerima durasi itu. Kalau user belum tahu
+atau batasnya lebih pendek, pecah jadi scene maksimal 30 detik.
 
 Cara memecah:
 1. **Pindah lokasi selalu berarti scene baru**, berapa pun durasinya.
-2. Di satu lokasi yang panjangnya lebih dari 30 detik, pecah di **jeda alami** — akhir satu
+2. Di satu lokasi yang panjangnya lebih dari 45 detik, pecah di **jeda alami** — akhir satu
    pertukaran dialog, diam yang panjang, tokoh masuk atau keluar, lompatan waktu.
 3. **Jangan pernah memecah di tengah dialog** atau di tengah satu gerakan.
 4. Kalau ada potongan di bawah 4 detik, gabungkan ke scene sebelah atau panjangkan dengan beat
@@ -226,8 +228,9 @@ Pembagian mengikuti alur cerita, bukan dibagi rata:
 |---|---|---|
 | 30 s, satu lokasi | 30 | — |
 | 30 s, dua lokasi | 14 + 16 | 27 + 3 — 3 di bawah batas |
-| 60 s | 30 + 30 · 20 + 20 + 20 | 25 + 35 — 35 melewati batas |
-| 90 s | 30 + 30 + 30 · 18 + 24 + 28 + 20 | 45 + 45 |
+| 45 s, satu momen utuh | 45 · 20 + 25 | 42 + 3 — 3 di bawah batas |
+| 60 s | 30 + 30 · 20 + 20 + 20 · 25 + 35 | 50 + 10 — 50 melewati batas |
+| 90 s | 30 + 30 + 30 · 45 + 45 · 18 + 24 + 28 + 20 | 60 + 30 — 60 melewati batas |
 
 Tiap scene di-generate terpisah, lalu disambung berurutan di editor. Karena itu timecode di dalam
 tiap prompt **selalu mulai dari 00:00**.

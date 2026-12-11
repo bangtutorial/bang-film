@@ -17,6 +17,9 @@ diparafrase.**
 
 ### Bentuk panjang — dipakai di prompt sheet karakter
 
+**Look kartun buah?** Enam hal di bawah tidak berlaku. Pakai bentuk panjang dan pendek di
+`gaya-buah.md`.
+
 Harus memuat enam hal ini, dalam urutan ini:
 
 1. Kebangsaan dan jenis kelamin

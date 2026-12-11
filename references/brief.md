@@ -29,10 +29,14 @@ sini milik user. Skill tidak punya pendapat soal angka.
 Alat tanya selalu menyediakan isian bebas, jadi opsi angka di kartu 2 hanyalah tawaran — user
 sering mengisi angka lain, dan itu yang dipakai.
 
+**User menyebut buah** (drama buah, karakter buah, style buah): look sudah terjawab, tulis
+`Kartun buah 3D` di `brief.md` dan jangan ditanyakan lagi. Rupanya diatur `gaya-buah.md`. Kalau user
+tidak menyebut buah, jangan menawarkannya sebagai default.
+
 Untuk **Scene/trailer tunggal**, pertanyaan jumlah episode dilewati, dan look boleh naik ke
 kartu 1.
 
-**Durasi lebih dari 30 detik** tidak masalah — satu prompt video memang dibatasi 4–30 detik, tapi
+**Durasi lebih dari 45 detik** tidak masalah — satu prompt video memang dibatasi 4–45 detik, tapi
 pemecahannya dikerjakan di gerbang 4 mengikuti alur cerita. Jangan membatasi durasi episode di sini.
 
 ## Yang tidak ditanyakan

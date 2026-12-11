@@ -1,4 +1,4 @@
-<!-- Pengisian (hapus komentar ini setelah diisi): durasi tiap scene 4–30 detik; baris SCENE
+<!-- Pengisian (hapus komentar ini setelah diisi): durasi tiap scene 4–45 detik; baris SCENE
 tanpa nomor dan timecode mulai 00:00; timecode shot satu desimal (0.0-2.5s). Tiap shot dibuka
 dalam gerakan. MOVEMENT NOTE selalu ada: In frame only, Opening, tujuan tiap tokoh ("is out to
 ..., with ..."), ritme/figuran, Pace. Dialog hanya di LINES, dengan jendela waktu di dalam

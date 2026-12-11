@@ -1,18 +1,23 @@
 ---
 name: bang-film
-description: "Merancang konsep dan MENULIS PROMPT untuk video AI live-action — microdrama vertikal berseri, short movie, atau scene/trailer tunggal. Skill ini TIDAK menggenerate media apa pun: keluarannya berkas teks berisi konsep cerita, cast bible, shot list, prompt sheet karakter (3 panel: close-up kiri, badan depan dan belakang kanan, nama tercetak di gambar), prompt plate set dan properti, dan prompt video berformat sebelas blok (VIDEO STYLE & FORMAT, LANGUAGE, OPTICS, CAMERA, LIGHTING, CRITICAL, CHARACTERS, LOCATION, AUDIO, MOVEMENT NOTE, SHOT BREAKDOWN) yang tinggal di-copy user ke AI gambar dan AI video mana pun. Tiap prompt video 4–30 detik (satu kali generate); episode yang lebih panjang dipecah mengikuti alur. Rasio, durasi, jumlah episode selalu ditanyakan, tidak pernah dipatok; jumlah shot tidak pernah ditanya. Gunakan saat user minta 'bang-film', bikin microdrama, drama pendek vertikal, short movie, film pendek AI, scene atau trailer, prompt video AI, shot list, sheet karakter, atau melanjutkan episode seri yang sudah ada. Bukan untuk animasi kartun 2D (bang-animation-stickman, bang-animation-horror, bang-animation-milojanes), bukan video 3D three.js (bang-3d-shorts), bukan motion graphic atau kinetic typography (bang-motion)."
+description: "Merancang konsep dan MENULIS PROMPT untuk video AI live-action atau bergaya KARTUN BUAH 3D (tokoh buah utuh bermata, berhidung, bermulut) — microdrama vertikal berseri, short movie, atau scene/trailer tunggal. Skill ini TIDAK menggenerate media apa pun: keluarannya berkas teks berisi konsep cerita, cast bible, shot list, prompt sheet karakter (3 panel: close-up kiri, badan depan dan belakang kanan, nama tercetak di gambar), prompt plate set dan properti, dan prompt video berformat sebelas blok (VIDEO STYLE & FORMAT, LANGUAGE, OPTICS, CAMERA, LIGHTING, CRITICAL, CHARACTERS, LOCATION, AUDIO, MOVEMENT NOTE, SHOT BREAKDOWN) yang tinggal di-copy user ke AI gambar dan AI video mana pun. Tiap prompt video 4–45 detik (satu kali generate); episode yang lebih panjang dipecah mengikuti alur. Rasio, durasi, jumlah episode selalu ditanyakan, tidak pernah dipatok; jumlah shot tidak pernah ditanya. Gunakan saat user minta 'bang-film', bikin microdrama, drama pendek vertikal, short movie, film pendek AI, scene atau trailer, prompt video AI, shot list, sheet karakter, drama buah / karakter buah / style buah / fruit drama, atau melanjutkan episode seri yang sudah ada. Bukan untuk animasi kartun 2D (bang-animation-stickman, bang-animation-horror, bang-animation-milojanes), bukan video 3D three.js (bang-3d-shorts), bukan motion graphic atau kinetic typography (bang-motion)."
 license: MIT
 metadata:
   author: Bang Tutorial
   author_url: https://youtube.com/bangtutorial
-  version: "1.4.0"
-  updated: "2026-11-28"
+  version: "1.5.0"
+  updated: "2026-12-11"
 ---
 
 # Bang Film — perancang konsep & penulis prompt video AI
 
-**v1.4.0 · by [Bang Tutorial](https://youtube.com/bangtutorial) · MIT.**
+**v1.5.0 · by [Bang Tutorial](https://youtube.com/bangtutorial) · MIT.**
 
+> **Baru di 1.5.0 — gaya kartun buah 3D.** Kalau user minta drama atau karakter buah, rupa tokohnya
+> mengikuti `references/gaya-buah.md`: buah utuh berkulit mulus dengan mata, hidung, dan mulut
+> langsung di kulitnya, tanpa wajah manusia. Contoh dan jangkar gayanya di
+> `assets/contoh/gaya-buah/`. Batas satu prompt video juga naik dari 30 ke 45 detik.
+>
 > **Baru di 1.4.0 — pengambilan gambar yang hidup.** Tiap shot dibuka dalam gerakan, gerak kamera
 > mengikuti aksi (travelling, handheld, slow push-in, statis hanya untuk insert), baris shot
 > memakai anatomi `UKURAN, titik potong, sisi, tinggi, gerak · aksi; yang soft di mana`,
@@ -57,6 +62,9 @@ bentroknya dan tawarkan resolusi; jangan diam-diam memilih.
 
 **Jumlah shot tidak pernah ditanyakan.** Shot ditentukan naskah dan AI video saat generate.
 
+**User menyebut buah?** Look-nya sudah terjawab: `Kartun buah 3D`. Jangan tanya look lagi, dan baca
+`references/gaya-buah.md` sekarang — pilihan buah dan aturan ceritanya berlaku sejak gerbang 2.
+
 **Output:** `brief.md`
 
 ### 2 · KONSEP → minta persetujuan
@@ -89,8 +97,9 @@ Baca `references/konsep.md` bagian naskah dan `references/copywriting.md`.
 **Output:** `epNN/naskah.md` — dialog lengkap supaya bisa dibaca sebagai cerita, rundown per shot,
 lalu pembagian scene.
 
-**Pembagian scene:** satu scene = satu prompt video = satu kali generate = **4–30 detik**.
-Episode lebih dari 30 detik dipecah mengikuti alur cerita — 60 detik bisa 30:30, 20:20:20, atau
+**Pembagian scene:** satu scene = satu prompt video = satu kali generate = **4–45 detik**.
+Scene di atas 30 detik hanya kalau AI video user menerimanya; banyak yang berhenti di 30.
+Episode yang melewati batas dipecah mengikuti alur cerita — 60 detik bisa 30:30, 20:20:20, atau
 pembagian lain yang pas dengan beat-nya. Pindah lokasi selalu berarti scene baru. Jangan memecah
 di tengah dialog.
 
@@ -134,7 +143,7 @@ Jalankan pengecek dulu:
 python assets/tools/check_prompts.py <folder proyek>
 ```
 
-Pengecek memeriksa salinan blok terkunci, sebelas blok, timecode, durasi 4–30 detik, token vs
+Pengecek memeriksa salinan blok terkunci, sebelas blok, timecode, durasi 4–45 detik, token vs
 berkas lampiran, tag lokasi, dan kata terlarang. Perbaiki sampai lolos. Lalu jalankan sisa
 checklist yang tidak bisa dicek mesin, dan serahkan daftar berkas plus cara pakainya.
 
@@ -176,9 +185,9 @@ kalimat, simpan sebagai versi baru, dan kembali ke versi sebelumnya kalau hasiln
     gambar** supaya sheet tidak tertukar saat dilampirkan sebagai referensi.
 12. **Tiga gerbang persetujuan tidak boleh dilompati**: setelah konsep, setelah cast bible, setelah
     shot list. Lebih murah mengganti satu paragraf daripada empat puluh prompt.
-13. **Satu prompt video = satu kali generate = 4–30 detik.** AI video sekarang menerima minimal
-    4 detik dan maksimal 30 detik per generate. Episode yang lebih panjang dipecah mengikuti alur
-    cerita, bukan dipotong rata.
+13. **Satu prompt video = satu kali generate = 4–45 detik.** Banyak AI video berhenti di 30 detik;
+    untuk scene di atas itu, sebutkan ke user bahwa AI video-nya harus menerimanya. Episode yang
+    lebih panjang dipecah mengikuti alur cerita, bukan dipotong rata.
 14. **Beat penting tidak boleh bergantung pada tulisan.** Nama di label, pesan di layar HP, papan
     nama — AI video tidak bisa diandalkan merender tulisan, dan prompt melarang teks di layar.
     Sampaikan lewat gambar atau suara.
@@ -203,11 +212,16 @@ kalimat, simpan sebagai versi baru, dan kembali ke versi sebelumnya kalau hasiln
     mencatat `his voice begins at ...s`. LANGUAGE memuat hitungan bicara per tokoh dan kalimat
     `Only the words inside double quotation marks are ever spoken aloud`.
 
+21. **Gaya kartun buah hanya kalau user memintanya**, dan rupanya mengikuti `references/gaya-buah.md`:
+    buah utuh, fitur langsung di kulit buah, tanpa area wajah atau kulit manusia, kulit mulus supaya
+    aman untuk penonton tripofobia, badan orang dewasa. Sheet tokoh baru memakai jangkar gaya supaya
+    semua tokoh terlihat satu dunia.
+
 **Ditolak / dihindari:**
 - Memanggil model generator apa pun dari dalam skill ini.
 - Menyebut rasio, resolusi, seed, atau nama model di dalam prompt.
 - Mengisi sendiri angka durasi atau jumlah episode karena user belum menjawab.
-- Prompt video di bawah 4 detik atau di atas 30 detik. Memecah scene di tengah dialog.
+- Prompt video di bawah 4 detik atau di atas 45 detik. Memecah scene di tengah dialog.
 - Format prompt video satu blok per shot. Satu blok = satu scene utuh, shot ada di dalamnya.
 - Istilah `SCREENPLAY`, `ACTION`, atau `SCENE` sebagai judul bagian. Hanya `SHOT BREAKDOWN`.
 - Kamera dikunci untuk seluruh scene (`Locked-off tripod shots`, `Movement is limited to very slow
@@ -230,6 +244,7 @@ kalimat, simpan sebagai versi baru, dan kembali ke versi sebelumnya kalau hasiln
 | `assets/template/` | kerangka kosong tiap berkas keluaran, disalin ke proyek baru |
 | `assets/tools/check_prompts.py` | pengecek gerbang 7 — Python 3, tanpa dependensi |
 | `assets/contoh/alamat-yang-sama/` | proyek lengkap hasil skill ini sendiri: microdrama 3 episode × 30 detik, lolos pengecek |
+| `assets/contoh/gaya-buah/` | gaya kartun buah: lima sheet, satu plate, cuplikan video, dan prompt aslinya; `pisang_sheet.png` adalah jangkar gaya |
 | `assets/contoh/` (berkas lepas) | potongan seri "Unit 7" + sheet karakter RAFA sebagai acuan visual tata letak sheet |
 
 ## Referensi
@@ -237,9 +252,10 @@ kalimat, simpan sebagai versi baru, dan kembali ke versi sebelumnya kalau hasiln
 | Berkas | Baca saat |
 |---|---|
 | `references/brief.md` | gerbang 1: dua kartu pertanyaan, aturan jangan menebak, menangani "terserah" dan jawaban yang bentrok |
-| `references/konsep.md` | gerbang 2 & 4: struktur per format, trope microdrama, arc, hook, cliffhanger, beat tanpa teks, shot list, shot berisiko, pembagian scene 4–30 detik |
+| `references/konsep.md` | gerbang 2 & 4: struktur per format, trope microdrama, arc, hook, cliffhanger, beat tanpa teks, shot list, shot berisiko, pembagian scene 4–45 detik |
 | `references/copywriting.md` | gerbang 2 & 4: hukum anti-generik, detektor klise, dialog yang tidak sinetron, rubrik |
 | `references/cast.md` | gerbang 3: anatomi blok cast, bentuk panjang vs pendek, token gambar, set, properti |
 | `references/prompt-aset.md` | gerbang 5: template sheet karakter 3 panel, set plate, plate properti, daftar Avoid wajib |
 | `references/prompt-video.md` | gerbang 6: delapan prinsip pengambilan gambar yang hidup, sebelas blok satu per satu, CONTINUITY, peta referensi dan tag lokasi, yang dilarang masuk prompt, anatomi baris SHOT dan bagian LINES |
+| `references/gaya-buah.md` | **hanya untuk look kartun buah**, sejak gerbang 1: rupa yang dikunci, pilihan buah, blok cast, template sheet dan plate, blok prompt video yang berubah, aturan cerita |
 | `references/verifikasi.md` | gerbang 7: pengecek, checklist manual, gejala → penyebab, memperbaiki prompt setelah user generate |

@@ -30,8 +30,8 @@ user yang memutuskan. Tulis "Tidak ada" kalau memang tidak ada.
 
 ## Pembagian scene
 
-Satu scene = satu prompt video = satu kali generate = **4–30 detik**. Pindah lokasi selalu scene
-baru; di satu lokasi yang lebih dari 30 detik, pecah di jeda alami, tidak di tengah dialog.
+Satu scene = satu prompt video = satu kali generate = **4–45 detik**. Pindah lokasi selalu scene
+baru; di satu lokasi yang lebih dari 45 detik, pecah di jeda alami, tidak di tengah dialog.
 
 | Scene | Shot | Durasi | Lokasi |
 |---|---|---|---|

@@ -1,6 +1,6 @@
 {
   "name": "bang-film",
-  "description": "Bang Film — an agent skill that designs AI live-action video and writes the prompts, without generating anything itself.",
+  "description": "Bang Film — an agent skill that designs AI video, live-action or 3D fruit cartoon, and writes the prompts, without generating anything itself.",
   "owner": {
     "name": "Bang Tutorial"
   },
@@ -9,8 +9,8 @@
       "name": "bang-film",
       "source": "./",
       "displayName": "Bang Film",
-      "description": "Microdrama series, short films and single scenes, planned through seven gates with three approvals: concept, cast and set bible, shot list, asset prompts and eleven-block video prompts ready to paste into any AI image and video model. A checker verifies locked blocks, timecodes, 4–30 second generations and banned words before handover.",
-      "version": "1.4.0",
+      "description": "Microdrama series, short films and single scenes, planned through seven gates with three approvals: concept, cast and set bible, shot list, asset prompts and eleven-block video prompts ready to paste into any AI image and video model. A checker verifies locked blocks, timecodes, 4–45 second generations and banned words before handover.",
+      "version": "1.5.0",
       "author": {
         "name": "Bang Tutorial",
         "url": "https://youtube.com/bangtutorial"

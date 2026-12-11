@@ -4,8 +4,8 @@ Berkas terpenting di skill ini. Keluarannya `epNN/prompt-video.md`.
 
 ## Batas durasi
 
-**Satu blok prompt = satu kali generate = 4–30 detik.** AI video sekarang menerima minimal 4 detik
-dan maksimal 30 detik per generate. Pembagian episode jadi scene dikerjakan di gerbang 4 — lihat
+**Satu blok prompt = satu kali generate = 4–45 detik.** Banyak AI video berhenti di 30 detik; scene
+di atas 30 detik hanya untuk AI video yang menerimanya. Pembagian episode jadi scene dikerjakan di gerbang 4 — lihat
 `konsep.md` bagian pemecahan scene. Di gerbang ini, tiap blok tinggal mengikuti pembagian itu.
 
 ## Bentuk berkas
@@ -57,6 +57,9 @@ mendorong anak pemilik bengkel ke depan semua orang.
 Prinsip 1 yang paling besar pengaruhnya. Model video mulai menggerakkan apa yang sudah bergerak di
 frame pertama; tokoh yang dideskripsikan "standing" akan berdiri, menunggu, lalu baru bergerak —
 dan di situlah rasa kakunya.
+
+**Look kartun buah?** Isi VIDEO STYLE & FORMAT, CRITICAL, dan CHARACTERS mengikuti `gaya-buah.md`.
+Sisanya sama.
 
 ## Sebelas blok, berurutan
 
@@ -550,7 +553,7 @@ Aturan:
 - Baris scene ditulis `SCENE [00:00-00:NN] LOKASI` — **tanpa nomor**. Tiap prompt adalah satu
   generate yang berdiri sendiri, jadi timecode-nya selalu mulai dari 00:00, termasuk untuk scene
   kedua dan ketiga sebuah episode. Nomor scene hanya ada di judul markdown di luar blok.
-- `NN` sama dengan durasi di baris pertama `VIDEO STYLE & FORMAT`, dan selalu 4–30.
+- `NN` sama dengan durasi di baris pertama `VIDEO STYLE & FORMAT`, dan selalu 4–45.
 - Timecode shot ditulis dengan satu desimal: `(0.0-2.5s)`. Harus bersambung tanpa celah dan tanpa
   tumpang tindih, dan shot terakhir berakhir tepat di `NN`.
 - **Tiap baris shot dimulai dari aksi yang sedang terjadi.** Shot pertama mengikuti `Opening:` di

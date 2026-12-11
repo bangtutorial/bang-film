@@ -16,6 +16,9 @@ Aset baru di episode ini: IBU.
 Aset yang baru dibutuhkan di episode belakangan ditulis di episode tempat ia pertama muncul —
 termasuk set yang hanya terlihat sekilas, misalnya ruangan yang diintip lewat celah pintu.
 
+**Look kartun buah?** Pakai template sheet dan pembuka plate di `gaya-buah.md`. Template di bawah
+menghasilkan orang sungguhan.
+
 ## Sheet karakter — tiga panel
 
 Susunan sudah dikunci dan tidak diubah: **close-up di kiri, badan depan di tengah, badan belakang

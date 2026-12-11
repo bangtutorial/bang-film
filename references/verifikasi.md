@@ -19,7 +19,7 @@ Yang dicek mesin:
 | Salinan identik | bentuk pendek cast di CHARACTERS, bentuk panjang + WARDROBE di sheet, blok set dan properti di LOCATION dan di plate |
 | Sebelas blok | ada semua dan berurutan; `CONTINUITY`, kalau ada, di antara LOCATION dan AUDIO |
 | Lokasi ganda | kalau satu prompt memakai lebih dari satu plate lokasi: tiap SHOT bertag lokasi, LOCATION memetakan plate ke shot, blok `CONTINUITY` ada |
-| Durasi | tiap prompt 4–30 s; judul, baris pertama, dan baris SCENE sepakat; total episode = `brief.md`; scene di `naskah.md` 4–30 s |
+| Durasi | tiap prompt 4–45 s; judul, baris pertama, dan baris SCENE sepakat; total episode = `brief.md`; scene di `naskah.md` 4–45 s |
 | Timecode | SHOT bernomor urut, boleh satu desimal, bersambung tanpa celah, berakhir tepat di durasi scene |
 | Dialog | hanya di `LINES`; tiap baris `S<n> (a-bs)` di dalam jendela shot-nya dan tidak tumpang tindih; tidak ada dialog yang diselipkan di antara shot |
 | Gambar hidup | CAMERA memuat `opens in motion`; MOVEMENT NOTE memuat `In frame only:`, `Opening:`, `is out to`, `Pace:`; tidak ada `stays still and listens` |
@@ -28,6 +28,7 @@ Yang dicek mesin:
 | Frasa wajib | `Never two consecutive shots from the same position`, `opens in motion`, `NOT a montage`, `no freeze frame`, larangan subtitle, `exactly as written` (dengan `Only the words inside double quotation marks`) atau `NO spoken dialogue` |
 | Sheet | label nama, `missing head`, `different faces between panels`, urutan panel |
 | Plate | `absolutely no people` |
+| Kartun buah | kalau Look di `brief.md` memuat kata "buah": fitur `directly on the` kulit buah, `uncut` atau `unpeeled`, `adult`, tanpa kata foto realistis; CRITICAL melarang wajah manusia |
 
 Perbaiki sampai keluarannya `Semua cek lolos.` Jangan serahkan proyek yang belum lolos.
 
@@ -55,6 +56,7 @@ Perbaiki sampai keluarannya `Semua cek lolos.` Jangan serahkan proyek yang belum
       shot.
 - [ ] Tidak ada bekas luka, tahi lalat, tato, tindik, atau tanda wajah lain di blok tokoh,
       kecuali tanda itu punya fungsi di naskah.
+- [ ] Look kartun buah: checklist tambahan di `gaya-buah.md` sudah dijalankan.
 - [ ] Shot berisiko sudah dilaporkan di gerbang 4 dan keputusan user tercatat di `naskah.md`.
 - [ ] Shot lewat celah, kaca, atau dari mata tokoh tidak menyebut tokoh atau kata tentang orang.
 - [ ] Bekas atau ketiadaan benda ditulis sebagai permukaan rata, tanpa kata kontras.
@@ -81,7 +83,7 @@ Perbaiki sampai keluarannya `Semua cek lolos.` Jangan serahkan proyek yang belum
 | Frame terasa datar | LIGHTING ditulis dengan kata sifat, bukan sumber dan arah |
 | Panel badan di sheet tanpa kepala | `missing head` tidak ada di daftar Avoid |
 | Orang bertambah antar potongan | jumlah tokoh tidak disebut eksplisit di blok CRITICAL |
-| Prompt ditolak tool atau klip terpotong | durasi di luar 4–30 detik per generate |
+| Prompt ditolak tool atau klip terpotong | durasi di luar 4–45 detik, atau di atas batas AI video yang dipakai user (sering 30 detik) — pecah scene-nya |
 | Pintu atau ruangan berubah antar klip | jalan masuk tokoh tidak tertulis di blok set, jadi model mengarangnya |
 | Tokoh tiba-tiba di sisi lain pintu, atau di dalam ruangan yang mestinya hanya diintip | dua plate lokasi tanpa peta referensi dan tag lokasi; pintu disebut tanpa menyebut sisinya |
 | Wajah atau kepala muncul di shot lewat celah atau kaca | tokoh atau kata tentang orang disebut di shot itu — termasuk daftar larangan `no face, no head` |

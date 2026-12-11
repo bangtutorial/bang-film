@@ -13,10 +13,12 @@ Yang dicek:
 - dialog hanya di LINES: tiap baris S<n> (a-bs) di dalam jendela shot-nya, tidak tumpang tindih
 - pengambilan gambar hidup: CAMERA memuat 'opens in motion'; MOVEMENT NOTE memuat
   'In frame only:', 'Opening:', 'is out to', 'Pace:'
-- durasi tiap prompt video 4-30 detik (satu kali generate)
+- durasi tiap prompt video 4-45 detik (satu kali generate)
 - total durasi per episode sama dengan brief.md
 - token [gambar_x] cocok dengan berkas di baris "Lampirkan" dan "Simpan sebagai"
 - kata terlarang di dalam blok prompt (rasio, header, nama berkas, kata kosong)
+- look kartun buah (Look di brief.md memuat kata "buah"): fitur langsung di kulit buah, buah
+  utuh, badan dewasa, tanpa kata foto realistis, CRITICAL melarang wajah manusia
 
 Yang tidak dicek dan tetap harus dilihat manusia: dua shot berurutan dari posisi kamera
 yang sama, mutu naskah, dan apakah MOVEMENT NOTE benar-benar memecah figuran.
@@ -31,12 +33,13 @@ OPSIONAL = {"CONTINUITY": "LOCATION"}  # blok opsional -> blok yang tepat mendah
 TERLARANG = ["9:16", "16:9", "4:5", "21:9", "vertical", "horizontal", "===", ".png", ".jpg",
              "SCREENPLAY", "resolution", "seed", "fps", "8k", "4k", "masterpiece",
              "award winning", "ultra realistic", "hyper detailed"]
-DURASI_MIN, DURASI_MAKS = 4, 30
+DURASI_MIN, DURASI_MAKS = 4, 45
 TOKEN = r"\[(gambar_[a-z0-9_]+)\]"
 ANGKA = r"(\d+(?:\.\d+)?)"   # detik, boleh satu desimal: 2.5
 TOLERANSI = 0.05
 
 masalah = []
+buah = False  # look kartun buah, dibaca dari brief.md
 jumlah = {"prompt video": 0, "prompt aset": 0, "naskah": 0}
 
 
@@ -259,11 +262,35 @@ def cek_prompt_video(f, cast, sets):
         if "exactly as written" in lang and \
                 "Only the words inside double quotation marks" not in lang:
             lapor(tempat, "LANGUAGE tidak memuat 'Only the words inside double quotation marks'")
+        if buah:
+            krit = rata(isi.get("CRITICAL", ""))
+            for wajib in ("never a human face", "expressions change fully with the scene"):
+                if wajib not in krit:
+                    lapor(tempat, f"kartun buah: CRITICAL tidak memuat '{wajib}'")
+            for kata in ("photorealistic", "skin tones"):
+                if kata in blk_rata.lower():
+                    lapor(tempat, f"kartun buah: '{kata}' bertentangan dengan look — hapus")
         if "NOT a montage" not in blk_rata:
             lapor(tempat, "VIDEO STYLE & FORMAT tidak memuat 'NOT a montage'")
         if "no freeze frame" not in blk_rata:
             lapor(tempat, "penutup tidak memuat 'no freeze frame'")
     return total
+
+
+def cek_buah_sheet(tempat, blk):
+    """Look kartun buah: buah utuh dengan fitur langsung di kulitnya, bukan orang berkepala buah."""
+    isi, _, avoid = blk.partition("Avoid:")
+    if not re.search(r"directly on the [\w ]*(?:peel|rind|skin of the fruit)", isi):
+        lapor(tempat, "kartun buah: fitur harus 'directly on the peel' (lihat gaya-buah.md)")
+    if "uncut" not in isi and "unpeeled" not in isi:
+        lapor(tempat, "kartun buah: buahnya harus utuh — 'uncut' atau 'unpeeled'")
+    if not re.search(r"\badult\b|\bwoman's body|\bman's body", isi):
+        lapor(tempat, "kartun buah: badan dewasa tidak ditulis, tokoh akan terbaca sebagai anak")
+    for kata in ("photorealistic", "human face", "fruit-human", "skin tone", "cheeks", "blush"):
+        if kata in isi.lower():
+            lapor(tempat, f"kartun buah: '{kata}' memunculkan wajah manusia — hapus")
+    if "human skin" not in avoid:
+        lapor(tempat, "kartun buah: Avoid tidak memuat 'human skin'")
 
 
 def cek_prompt_aset(f, cast, sets):
@@ -294,9 +321,12 @@ def cek_prompt_aset(f, cast, sets):
             for wajib in ("missing head", "different faces between panels"):
                 if wajib not in blk:
                     lapor(tempat, f"Avoid tidak memuat '{wajib}'")
-            urut = [blk.find(p) for p in ("LEFT PANEL: tight close-up", "MIDDLE PANEL", "RIGHT PANEL")]
+            kiri = re.search(r"LEFT PANEL: (?:tight )?close-up", blk)
+            urut = [kiri.start() if kiri else -1, blk.find("MIDDLE PANEL"), blk.find("RIGHT PANEL")]
             if -1 in urut or urut != sorted(urut):
                 lapor(tempat, "panel harus berurutan: close-up kiri, depan tengah, belakang kanan")
+            if buah:
+                cek_buah_sheet(tempat, blk)
         else:
             s = next((s for s in sets.values() if s["token"] == token), None)
             if not s:
@@ -308,6 +338,8 @@ def cek_prompt_aset(f, cast, sets):
                 lapor(tempat, "blok tidak identik dengan set.md")
             if "absolutely no people" not in blk:
                 lapor(tempat, "plate tidak memuat 'absolutely no people'")
+            if buah and "photorealistic" in blk.lower():
+                lapor(tempat, "kartun buah: plate memakai render animasi 3D, bukan 'photorealistic'")
 
 
 def cek_naskah(f, durasi_ep):
@@ -328,7 +360,11 @@ def main():
         print(__doc__)
         sys.exit(2)
     folder = pathlib.Path(sys.argv[1])
-    m = re.search(r"\| Durasi \| (\d+) detik", (folder / "brief.md").read_text(encoding="utf-8"))
+    global buah
+    brief = (folder / "brief.md").read_text(encoding="utf-8")
+    look = re.search(r"^\| Look \| (.*) \|", brief, re.M)
+    buah = bool(look and re.search(r"\bbuah\b", look.group(1), re.I))
+    m = re.search(r"\| Durasi \| (\d+) detik", brief)
     durasi_ep = int(m.group(1)) if m else None
     cast, sets = baca_cast(folder), baca_set(folder)
     for t, c in cast.items():
